@@ -1,5 +1,10 @@
 # Carto changelog
 
+## 0.3.1
+
+* Fixed the issue that the mod couldn’t function properly with the game version 1.2. [Reported by [Ardarin_yt](https://forum.paradoxplaza.com/forum/members/ardarin_yt.1824088/)]
+* The incorrect behavior of SettingsUIHideByCondition attribute, which was one of the known issues of the mod, [was fixed by the game developers in the patch 1.2.0f1](https://forum.paradoxplaza.com/forum/threads/detailers-patch-2-1-2-0f1-patch-notes.1720277/).
+
 ## 0.3
 
 * Now Carto can export points of interest (POIs).

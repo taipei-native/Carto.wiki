@@ -3,9 +3,9 @@
 Use the Carto mod for Cities: Skylines 2 to export your city data, and visualize it in layers in Geographical Information Systems (GIS) software or online viewers. This can help you analyze your city and plan ahead.
 
 > [!TIP]
-> This manual is compatible with version 0.3.
+> This manual is compatible with version 0.3.1.
 
-這是 Carto 使用手冊的首頁，[中文版說明|Home-zh](Home-zh.md) 請由此進；**目前手冊適用於版本 0.3**
+這是 Carto 使用手冊的首頁，[[中文版說明|Home-zh]] 請由此進；**目前手冊適用於版本 0.3.1**。
 
 On this page:
 
@@ -43,10 +43,6 @@ On the General tab, you'll select the export format, naming conventions, the coo
 ### Export file naming formats
 
 The default option is **Feature Type**. You can choose **City Name + Feature Type** or **Map Name + Feature Type**, or create your own. The first two use the map and city name respectively, such as `My City_Area.shp` or `My Map_Building.json`. Select **Custom** to customize the file name.
-
-> [!TIP]
->
-> Due to a known issue, the **Custom Name** field doesn't display when you select **Custom Name** from the drop-down. Click **Show Advanced** twice to force the game to reload the user interface.
 
 ![Custom file name format input box](src/Carto-General-Custom-Format.png)
 
@@ -96,9 +92,6 @@ These are the features you can customize:
 | Zoning                  | Vector   | The zoning cells (small blocks)                                |   ![Zoning](src/Carto-Zoning.png)    |
 
 In general, you'll only need to select from these six options. If you want to have greater control over the exported fields, select **Advanced Mode**. You can configure each feature type's fields by selecting an option from the **Select Feature** drop-down.
-
-> [!NOTE]
-> Due to a known issue, double-click **Show Advanced** button after switching options in the **Select Feature** drop-down to force the game to reload the interface.
 
 ![Advanced Mode](src/Carto-Custom-Export-Tab-Advanced.png)
 
