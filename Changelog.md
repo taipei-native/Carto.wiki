@@ -1,5 +1,10 @@
 # Carto changelog
 
+## 0.3.2
+
+* Fixed an issue where the mod didn’t properly handle missing prefabs. [Reported by [kang93jun](https://forum.paradoxplaza.com/forum/members/kang93jun.1790931/)]
+* Added a completion sound effect that plays when the export finishes. [Suggested by kiyokawa1900]
+
 ## 0.3.1
 
 * Fixed the issue that the mod couldn’t function properly with the game version 1.2. [Reported by [Ardarin_yt](https://forum.paradoxplaza.com/forum/members/ardarin_yt.1824088/)]

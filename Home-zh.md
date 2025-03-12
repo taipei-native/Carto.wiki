@@ -1,6 +1,6 @@
-這是 Carto 使用手冊的首頁，請參閱各章節獲得更多資訊。**目前手冊適用於版本 0.3.1**。
+這是 Carto 使用手冊的首頁，請參閱各章節獲得更多資訊。**目前手冊適用於版本 0.3.2**。
 
-This is the homepage of Carto’s user manual; please visit [[English version|Home]] here. **The current manual version is compatible with version 0.3.1**.
+This is the homepage of Carto’s user manual; please visit [[English version|Home]] here. **The current manual version is compatible with version 0.3.2**.
 
 ### 教學
 
@@ -75,7 +75,7 @@ Carto 的使用者介面位於**選項**中，你可以從遊戲主畫面上直�
 
 ![預設的自訂輸出分頁介面](src/Carto-Custom-Export-Tab-Default-zh.png)
 
-*0.3.1 版本預設的自訂輸出分頁介面。*
+*0.3.2 版本預設的自訂輸出分頁介面。*
 
 第二個介面是「自訂輸出分頁」，你可以在此自訂想要輸出的項目與內容。一般來說這個分頁的選項無法被同時更改，這是因為根據你在一般分頁中選擇的檔案格式不同，不適用目前檔案格式的圖徵類型會無法被勾選／反勾選。以下提供各種圖徵的對應表：
 
@@ -93,7 +93,7 @@ Carto 的使用者介面位於**選項**中，你可以從遊戲主畫面上直�
 
 ![進階頁面](src/Carto-Custom-Export-Tab-Advanced-zh.png)
 
-*0.3.1 版本預設的進階輸出選項介面*
+*0.3.2 版本預設的進階輸出選項介面*
 
 Carto 提供兩種類別的欄位，分別是「空間」與「非空間」兩種。前者儲存了目前選擇圖徵的空間資料，**也就是它們的形狀**；後者儲存了目前選擇圖徵的屬性資料，**換句話說就是它們的統計資料**。目前 Carto 要求使用者對於每一種圖徵都必須選擇至少一項空間欄位，而非空間欄位則無特別限制（因為 Carto 總是會輸出物件的名稱欄位）。以下列出 Carto 支援的所有欄位類別：
 
@@ -385,7 +385,7 @@ Carto 提供兩種類別的欄位，分別是「空間」與「非空間」兩�
 
 ![預設的雜項分頁介面](src/Carto-Misc-Tab-Default-zh.png)
 
-*0.3.1 版本預設的雜項分頁介面。*
+*0.3.2 版本預設的雜項分頁介面。*
 
 最後一個分頁是雜項分頁。第一個是 <a id="GeoTIFF格式"></a>**GeoTIFF 格式**選項，一共有三種模式可供選擇，分別是「Int16」、「Norm16」和「Float32」。三者的對照表如下：
 
@@ -464,6 +464,11 @@ Carto 提供兩種類別的欄位，分別是「空間」與「非空間」兩�
 *你可以使用建築、網路、分區等圖徵來輔助相片的空間對位。*
 
 ## 更新日誌
+
+### 0.3.2
+
+* 修正模組無法適當處理預製組件遺失的情況。［由 [kang93jun](https://forum.paradoxplaza.com/forum/members/kang93jun.1790931/) 回報］
+* 添加輸出完成的音效。［由 kiyokawa1900 建議］
 
 ### 0.3.1
 
