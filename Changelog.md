@@ -1,5 +1,11 @@
 # Carto changelog
 
+## 0.3.3
+
+* Ensured graceful handling of missing zoning prefabs when exporting buildings.
+* Fixed an issue where the polygons of several parking lot roads and the covered pedestrian bridge were missing two vertices. [Reported by jefferyharrell]
+* Fixed an issue where the category field of several networks were not tagged correctly due to the tab rearrangement of UI menu. [Reported by [Excellent Guy](https://forum.paradoxplaza.com/forum/members/excellent-guy.1563249/)]
+
 ## 0.3.2
 
 * Fixed an issue where the mod didn’t properly handle missing prefabs. [Reported by [kang93jun](https://forum.paradoxplaza.com/forum/members/kang93jun.1790931/)]
