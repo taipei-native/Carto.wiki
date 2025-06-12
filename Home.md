@@ -3,9 +3,9 @@
 Use the Carto mod for Cities: Skylines 2 to export your city data, and visualize it in layers in Geographical Information Systems (GIS) software or online viewers. This can help you analyze your city and plan ahead.
 
 > [!TIP]
-> This manual is compatible with version 0.3.3.
+> This manual is compatible with version 0.3.4.
 
-這是 Carto 使用手冊的首頁，[[中文版說明|Home-zh]] 請由此進；**目前手冊適用於版本 0.3.3**。
+這是 Carto 使用手冊的首頁，[[中文版說明|Home-zh]] 請由此進；**目前手冊適用於版本 0.3.4**。
 
 On this page:
 

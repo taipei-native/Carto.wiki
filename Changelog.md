@@ -1,5 +1,11 @@
 # Carto changelog
 
+## 0.3.4
+
+* Recompiled the mod to ensure compatibility with game version 1.3.
+* Upgraded target .NET Framework from 4.7.2 to 4.8.
+* Cleaned up the project file for improved consistency with the mod template.
+
 ## 0.3.3
 
 * Ensured graceful handling of missing zoning prefabs when exporting buildings.
