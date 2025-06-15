@@ -1,5 +1,9 @@
 # Carto changelog
 
+## 0.3.5
+
+* Fixed negative water depth values in exported GeoTIFF after 1.3.3f1 patch. [Reported by [Excellent Guy](https://forum.paradoxplaza.com/forum/members/excellent-guy.1563249/)]
+
 ## 0.3.4
 
 * Recompiled the mod to ensure compatibility with game version 1.3.
