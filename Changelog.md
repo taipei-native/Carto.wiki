@@ -1,5 +1,10 @@
 # Carto changelog
 
+## 0.3.6
+
+* Fixed invalid transition geometries between roundabouts and parking roads [Reported by [mikeymike316](https://forum.paradoxplaza.com/forum/members/mikeymike316.1333599/)]
+* Rewrote the algorithm for generating roundabout boundaries.
+
 ## 0.3.5
 
 * Fixed negative water depth values in exported GeoTIFF after 1.3.3f1 patch. [Reported by [Excellent Guy](https://forum.paradoxplaza.com/forum/members/excellent-guy.1563249/)]
