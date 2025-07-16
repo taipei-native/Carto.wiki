@@ -1,5 +1,9 @@
 # Carto changelog
 
+## 0.3.7
+
+* Fixed vertex ordering for area, building, and network features to ensure all exterior rings follow specific orientation. This change aligns with the GeoJSON standard (RFC 7946, 2016) and the ESRI Shapefile specification (1998), which require opposite winding orders. [Reported by [Baka-gourd](https://mods.paradoxplaza.com/authors/Baka-gourd)]
+
 ## 0.3.6
 
 * Fixed invalid transition geometries between roundabouts and parking roads [Reported by [mikeymike316](https://forum.paradoxplaza.com/forum/members/mikeymike316.1333599/)]
