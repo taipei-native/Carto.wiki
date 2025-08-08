@@ -208,14 +208,14 @@ Carto supports 40 attributes. *Raster features don’t have attributes*.
 | Asset | 0.1+   | `Building`, `Network` | String | The title of the asset. |
 | Brand | 0.2+   | `Building` | String | The name of the enterprise renting the property. |
 | Category | 0.1+ | `Building`, `Network`, <br/>`POI` | String | The sub-type of the in-game objects. <ul> <li>See the [Category List](Values#category) for all possible values.</li> <li>A feature can have multiple categories when the [Category Display Mode](#display-modes) dropdown is set to *All*. These values are separated by commas.</li> </ul> |
-| Color | 0.1.1+  | `Transport Route`, `Zoning` | String | The route or zoning color. <br/>When the [Use Zone Color Changer’s Color](#zone-color-changer) option is enabled, the value will be replaced by the mod’s current settings.  |
+| Color | 0.1.1+  | `Transport Route`, `Zoning` | String | The route or zoning color. <br/>When the [Use Zone Color Changer’s Colors](#use-zone-color-changers-colors) option is enabled, the value will be replaced by the mod’s current settings.  |
 | Company | 0.2.2+ | `Area` | Integer | Number of companies in the area. <br/>Carto regards a factory or a store as one company, even under the same brand. |
 | Density | 0.1.1+ | `Zoning` | String | The development intensity of the zoning type. <br/>Values: <ul> <li>`Generic` — *Unspecified*</li> <li>`Low`</li> <li>`Medium`</li> <li>`High`</li> </ul> |
 | Direction | 0.1+ | `Network` | String | The direction in which vehicles move. <br/>Values: <ul> <li>`Both`</li> <li>`Backward`</li> <li>`Forward`</li> </ul> |
 | Elevation | 0.1+ | `Building`, `Network` | Float | The average elevation in **meters** (m). |
 | Employee | 0.2+ | `Area`, `Building` | Integer | The number of workers *employed* in the area. <br/>[See Labor vs. Employee.](#employee-labor-disambiguation) |
 | Form | 0.1+    | `Network` | String | The form of the network. <br/>Values: <ul> <li>`Normal` — *Ground level*</li> <li>`Elevated`</li> <li>`Tunnel`</li> </ul> |
-| Household | 0.2+ | `Area`, `Building` | Integer | The number of households. <br/>When the [Count Homeless Residents](#count-homeless) option is enabled, the homeless living in the parks are included. |
+| Household | 0.2+ | `Area`, `Building` | Integer | The number of households. <br/>When the [Count Homeless Residents](#count-homeless-residents) option is enabled, the homeless living in the parks are included. |
 | Labor | 1.0+   | `Area`, `Building` | Integer | The number of employed residents. <br/>[See Labor vs. Employee.](#employee-labor-disambiguation) |
 | Lane | 1.0+    | `Network` | Integer | The number of motorized vehicle lanes. |
 | Length | 0.1+  | `Network`, `Transport Route` | Float | The length in **meters** (m). |
@@ -227,17 +227,17 @@ Carto supports 40 attributes. *Raster features don’t have attributes*.
 | Passenger | 1.0+ | `Transport Route` | Integer | The number of the passengers. |
 | Product | 0.2+ | `Building` | String | The merchandise sold by stores or factories. |
 | Profit | 1.0+  | `Area`, `Building` | Float | The average profit of companies in **¢ per month** (¢/month). |
-| Resident | 0.2+ | `Area`, `Building` | Integer / Composite (Integer) | The number of residents. <ul> <li>When the [Count Homeless Residents](#count-homeless) option is enabled, the homeless living in the parks are included.</li> <li>Split by gender if [Separate by Gender](#seperate-by-gender) is enabled:</li> <ul> <li>GeoJSON: `Resident_Female`, `Resident_Male`</li> <li>Shapefile: `Rsdt_fmle`, `Rsdt_male`</li> </ul> </ul> |
-| Route | 1.0+   | `Transport Route` | String | The route number or acronym. <br/>When the [Use Extended Transport Manager Acronyms](#extended-transport-manager) option is enabled, the values are replaced by those defined in Extended Transport Manager. |
+| Resident | 0.2+ | `Area`, `Building` | Integer / Composite (Integer) | The number of residents. <ul> <li>When the [Count Homeless Residents](#count-homeless-residents) option is enabled, the homeless living in the parks are included.</li> <li>Split by gender if [Separate by Gender](#separate-by-gender) is enabled:</li> <ul> <li>GeoJSON: `Resident_Female`, `Resident_Male`</li> <li>Shapefile: `Rsdt_fmle`, `Rsdt_male`</li> </ul> </ul> |
+| Route | 1.0+   | `Transport Route` | String | The route number or acronym. <br/>When the [Use Extended Transport Manager Acronyms](#use-extended-transport-manager-acronyms) option is enabled, the values are replaced by those defined in Extended Transport Manager. |
 | Sex Ratio | 1.0+ | `Area`, `Building` | Float | The male-to-female ratio in **percentage** (%). |
 | Stop | 1.0+    | `Transport Route` | Integer | The number of stops on the route. |
-| Theme | 0.1.1+  | `Building`, `Zoning` | String | The style of the assets. <br/>When [Treat Asset Packs as Themes](#asset-packs) option is enabled, the asset pack names are included. |
+| Theme | 0.1.1+  | `Building`, `Zoning` | String | The style of the assets. <br/>When [Treat Asset Packs as Themes](#treat-asset-packs-as-themes) option is enabled, the asset pack names are included. |
 | Transport | 1.0+ | `Transport Route` | String | The transport mode of the route. <br/>See the [Transport List](Values#transport) for all possible values. |
 | Unlocked | 0.1+ | `Area` | Boolean / Integer | The purchase status of the map tiles. <ul> <li>When exported to GeoJSON: boolean (`true`, `false`)</li> <li>When exported to Shapefile: integer (`1`, `0`)</li> </ul> |
 | Usage | 1.0+   | `Transport Route` | Float | The usage rate of the route in **percentage** (%). |
 | Vehicle | 1.0+ | `Transport Route` | Integer | The number of the vehicles on the route. |
 | Volume | 1.0+  | `Network` | Float | The traffic volume in **cars per hour** (cars/h) at **12PM**. |
-| Wage | 1.0+    | `Area`, `Building` | Float | The average wage of labors in **¢ per month** (¢/month). <br/>When [Include Only Taxable Income](#taxable-income) option is enabled, shows taxable income instead of gross. |
+| Wage | 1.0+    | `Area`, `Building` | Float | The average wage of labors in **¢ per month** (¢/month). <br/>When [Include Only Taxable Income](#include-only-taxable-income) option is enabled, shows taxable income instead of gross. |
 | Weight | 1.0+  | `Transport Route` | Integer | The total cargo weight in **grams** (g). |
 | Width | 0.1+   | `Network` | Float | The width in **meters** (m). |
 | Zone | 1.0+    | `Building` | String | The name of the zoning type. |
@@ -272,7 +272,7 @@ To find coordinates, right-click any location on Google Maps, then copy the coor
 ![Copying the coordinate on Google Maps.](./src/Projection-Google-Maps-en.png)
 
 > [!NOTE]
-> While `listed` under the Projection dropdown, WGS84 is **not technically a projection**. \
+> While listed under the *Projection* dropdown, WGS84 is **not technically a projection**. \
 > It refers to a *Geographic Coordinate System* (GCS) based on the WGS84 datum.
 
 ### UTM
@@ -302,6 +302,19 @@ If you’re unsure of any values, check the OGC WKT (Well-Known Text) definition
 
 > [!NOTE]
 > These sites may list incorrect transformation parameters—if in doubt, refer to your GIS software (e.g. QGIS, ArcGIS).
+
+> [!IMPORTANT]
+> Carto supports Transverse Mercator projections that meet the following criteria:
+>
+> * Uses **meters** (EPSG: 9001) as the linear unit and **degrees** (EPSG: 9102) as the angular unit.
+> * Defines the **X-axis as easting** (east) and the **Y-axis as northing** (north).
+
+> [!WARNING]
+> To reproject GeoTIFFs using a custom TM projection, Carto relies on the non-standard GDAL GeoKey [GeogTOWGS84GeoKey](https://github.com/opengeospatial/geotiff/issues/6) (ID: 2062). \
+> **Compatibility is not guaranteed.** Some GIS tools may not recognize or correctly interpret it.
+
+<details>
+<summary>Expand to view configuration examples.</summary>
 
 #### Example 1 - TWD97 / TM2 zone 121 (EPSG: 3826)
 
@@ -384,17 +397,171 @@ Let’s say you’re building a city… on the Moon. There’s no EPSG code, and
 
 Then, configure the rest of the projection parameters as per USGS documentation.
 
-> *And one last thing…* \
-> *I hope the [oxygen is included](https://en.wikipedia.org/wiki/Oxygen_Not_Included) in your city.*
+</details>
 
 ## Set miscellaneous options
 
+The final tab is the **Miscellaneous** tab, which includes additional configuration options grouped into three sections: *File*, *Geometry*, and *Attribute*.
+
+![The Miscellaneous tab](./src/Tab-Misc-en.png)
+
+### File options
+
+* **Output Elevation** – Includes elevation (Z value) in each vector vertex. \
+  *Note: this may significantly increase the file size.*
+* **Output Minimized GeoJSON** – Removes unnecessary whitespace and line breaks from the GeoJSON output to reduce file size. \
+  *Note: Some GIS tools may have trouble reading minimized files.*
+* **Play Completion Sound** and **Show Completion Dialog** – Toggles for audio and visual notifications upon export completion.
+
+### Geometry options
+
+* **Export Inactive Routes** – Includes disabled transport routes in the export.
+* **Export Service Upgrade Building POIs** – Exports service upgrade buildings as individual POI features.
+* **Export Unzoned Cells** – Exports all zoning cells, including unzoned ones. This may **greatly increase the file size** depending on the save data.
+
+### Attribute options
+
+<a id="calculate-map-tile-statistics"></a>
+
+* **Calculate Map Tile Statistics** – Generates statistical data for each map tile, including attributes: \
+  `Age`, `Company`, `Employee`, `Household`, `Labor`, `Profit`, `Resident`, `Sex Ratio` & `Wage`. \
+  *Disabling this produces results compatible with version 0.x.*
+
+<a id="count-homeless-residents"></a>
+
+* **Count Homeless Residents** – Includes homeless citizens in the `Household` and `Resident` attributes. \
+  *Since game version 1.2.0f1 (December 11, 2024), [the homeless citizens are considered as valid population](https://forum.paradoxplaza.com/forum/threads/detailers-patch-2-1-2-0f1-patch-notes.1720277). Disable this for compatibility with earlier versions.*
+
+<a id="display-modes"></a>
+
+* **Display Mode** dropdowns, namely: \
+  *Category: Building Display Mode*, *Category: Network Display Mode*, *Category: POI Display Mode*, and *Zoning: Display Mode*. \
+  *All* exports all valid categories (comma-separated); *Single* exports only the most appropriate one per feature.
+
+<a id="road-classification"></a>
+
+* **Category: Road Classification** – Defaults to *Vanilla*, which uses the game’s built-in hierarchy. \
+  Other options include *Speed Limit* and *Width*, defined as:
+
+  | Category | Speed Limit (km/h) | Width (m) |
+  | -------- | -----------------: | --------: |
+  | `Small`  |               < 50 |      < 24 |
+  | `Medium` |              50–60 |     24–32 |
+  | `Large`  |               ≥ 60 |      ≥ 32 |
+
+<a id="treat-pets-as-passengers"></a>
+
+* **Passenger: Treat Pets as Passengers** – Includes pets when calculating total passenger counts per route. \
+  *Yes, the game does count pets as passengers (as of version 1.3.3f1).*
+
+<a id="separate-by-gender"></a>
+
+* **Resident: Separate by Gender** – Splits the Resident attribute into two fields for male and female populations.
+  * GeoJSON field names: `Resident_Female` & `Resident_Male`.
+  * Shapefile field names: `Rsdt_fmle` & `Rsdt_male`.
+
+<a id="treat-asset-packs-as-themes"></a>
+
+* **Theme: Treat Asset Packs as Themes** – Assigns the same Theme attribute to all buildings and zoning cells from the same asset pack, using the pack’s name.
+
+<a id="include-only-taxable-income"></a>
+
+* **Wage: Include Only Taxable Income** – Replaces gross income with taxable income in the Wage attribute. \
+  Formula: Taxable Income = Gross Income − Exemptions. \
+  *The table of each education level’s exemption, as of game version 1.3.3f1:*
+
+  | Education Level | Exemption (¢/month) |
+  | --------------- | ------------------: |
+  | Uneducated      |              ¢ 1500 |
+  | Poorly educated |              ¢ 1800 |
+  | Educated        |              ¢ 2100 |
+  | Well educated   |              ¢ 2400 |
+  | Highly educated |              ¢ 2700 |
+
+#### Mod Integration
+
+These options only appear when the respective mods are detected.
+
+<a id="use-zone-color-changers-colors"></a>
+
+* **Color: Use Zone Color Changer Colors** – Appears when [Zone Color Changer](https://mods.paradoxplaza.com/mods/81568/Windows) ([GitHub](https://github.com/JadHajjar/ZoneColorChanger-CSII)) is loaded. \
+  *Overrides zoning colors with those defined by the mod.*
+
+<a id="use-extended-transport-manager-acronyms"></a>
+
+* **Route: Use Extended Transport Manager Acronyms** – Appears when [Extended Transport Manager](https://mods.paradoxplaza.com/mods/74238/Windows) ([GitHub](https://github.com/klyte45/CS2-ExtendedTransportManager)) is loaded. \
+  *Replaces route numbers with the acronyms defined by the mod.*
+
 ## Export files
+
+Click **Export Files** on the General tab to export in-game objects and data. Once the export finishes, click **Open Export Directory** to access the output folder (`C:\Users\<UserName>\AppData\LocalLow\Colossal Order\Cities Skylines II\ModsData\Carto`). Since Carto can only collect the relevant data after a save is loaded or an editor is launched, *Export Files remains disabled until the condition is met.*
+
+You can reset all settings by clicking **Reset Settings**. To prevent accidental clicks, a confirmation dialog displays.
 
 ## Post-export: Now what?
 
+After you export the files, how do you view and use the data?
+
+### Use Carto data with GIS software
+
+We recommend GIS software because it provides not only a powerful platform to view and edit the data, but also a set of tools to perform in-depth geographical analysis:
+
+* [QGIS](https://www.qgis.org/) is free, open-source software with numerous plug-ins developed and maintained by volunteers, which is why it’s recommended. Here’s a [[step-by-step tutorial|Tutorial]] to export maps with Carto and QGIS.
+* [ArcGIS Pro](https://pro.arcgis.com/en/pro-app/latest/get-started/get-started.htm) is paid software developed by Esri. Compared to its online version (ArcGIS Online), the desktop version has many more analysis tools you can choose from (recommended if you have a license).
+
+### Use Carto data with online viewers
+
+If you want to visualize the exported files but don’t have access to GIS software, you can use these sites to upload and view your geospatial data:
+
+* [mapshaper](https://mapshaper.org/) supports GeoJSON and Shapefile. You can import multiple layers and the file-loading process is efficient. (Recommended)
+* [geojson.io](https://geojson.io/) supports GeoJSON. You can edit the shape and change the color at the same time. (Recommended)
+* [Survey Transfer](https://app.surveytransfer.net/) supports GeoJSON, Shapefile, and GeoTIFF. The website requires you to register your account only with a 14-day free trial. (Not recommended)
+* [ArcGIS Online](https://maps.arcgis.com/apps/mapviewer/index.html) supports GeoJSON, Shapefile, and GeoTIFF. However, you have to purchase the license to access the features. (Not recommended if you don’t have a license.)
+
+### Use Carto data with geospatial libraries
+
+If you want to develop an application that works with the data, consider these libraries:
+
+* [GDAL](https://github.com/OSGeo/gdal) is a library that serves as a convertor between multiple geospatial data formats.
+* [GeoPandas](https://github.com/geopandas/geopandas) is a Python library where you can access data by the class `GeoDataFrame`.
+* [sf](https://github.com/r-spatial/sf) is an R library where you can access data by the class `sf` (simple feature).
+
+You can find more information on this topic at [Awesome GIS](https://github.com/sshuair/awesome-gis).
+
 ## Styling examples
+
+You can change the display of data like points of interest using Carto styles in tools like QGIS.
+
+* A classic street map using Area, Building, Network (Edge), POI, Terrain, and Water Bodies features:
+
+  <img alt="Classic street map." src="./src/Example-1.png" width=600 />
+
+* A map showing the output value of each district in the city, using Area features only: \
+  *The ouput value is defined as Company attribute × Profit attribute.*
+
+  <img alt="Economy report map." src="./src/Example-2.png" width=600 />
+
+* A map showing the fierce competition of the beverage industry in the city, using Area, Building, and Water Bodies features:
+
+  <img alt="Beverage industry map." src="./src/Example-3.png" width=600 />
+
+* This is an example showing that you can use Building, Network, and Zoning features to assist your georeferencing process:
+
+  <img alt="Application in georeferencing." src="./src/Example-4.png" width=600 />
 
 ## Feedback and contact
 
+You can reach me at:
+
+* 🌐 [Paradox Forum](https://forum.paradoxplaza.com/forum/threads/carto.1699089/)
+* 🛜 [Cities: Skylines Modding](https://discord.gg/HTav7ARPs2) - *English ONLY*
+* 🛜 [Cities: Skylines Taiwan Assets](https://discord.gg/Gz4K66jT64) - *Chinese preferred*
+* 📧 [4alpelna4lve@gmail.com](mailto:4alpelna4lve@gmail.com)
+
+ Use GitHub’s [issues](https://github.com/taipei-native/Carto/issues) or [discussions](https://github.com/taipei-native/Carto/discussions) to start a more in-depth discussion or report complicated bugs, as it isn’t easy to track them between threads.
+
 ## See also
+
+* [[Carto/GIS tutorial|Tutorial]]
+* [[Changelog|Changelog]]
+* [[Attribute value List|Values]]
