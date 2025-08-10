@@ -1,3 +1,6 @@
+> View this page in other language: \
+> [[中文|Changelog-zh]]
+
 ## 1.0
 
 ### Major Additions
@@ -6,24 +9,37 @@
 
 * **Transport routes** — Added as a new exportable feature type with the following attributes: \
     Color, Length, Model, Name, Object, Passenger, Route, Stop, Transport, Usage, Vehicle & Weight.
-* **Specialized industries** and **landfills** — Now included under the Buildings feature type.
+* **Specialized industries** and **landfills** — Now included under the Building feature type.
+* **Runways**, **Taxiways**, and **Waterways** — Now included under the Network feature type.
 
 ### New Attributes
 
 * Newly added attributes (17 in total): \
   <u>Age</u>, <u>Labor</u>, <u>Lane</u>, <u>Limit</u>, Model, Passenger, <u>Profit</u>, Route, <u>Sex Ratio</u>, Stop, Transport, Usage, Vehicle, <u>Volume</u>, <u>Wage</u>, Weight & <u>Zone</u>. \
   *Underlined attributes are added to the existing features only.*
+* New attribute values: \
+  Category [building features only] (10 in total):
+  * *Abandoned*, *Condemned*, *Destroyed*, *Farmland*, *Fishery*, *Forestry*, *Landfill*, *OilField*, *Quarry* & *Ranch*.
+
+  Category [network features only] (4 in total):
+  * *Bus*, *Runway*, *Taxiway* & *Waterway*.
+
+  Category [POI features only]:
+  * *IndustrialFish*.
+
+  Object (11 in total):
+  * *Extractor*, *Landfill*, *POIPrivate*, *POIPublic*, *POITransport*, *POIUtility*, *RouteCargo*, *RoutePassenger*, *Runway*, *Taxiway* & *Waterway*.
 
 ### Performance
 
 Significant optimization has been implemented in file export processes:
 
 * GeoJSON export: \
-  Now **95% – 99% faster** compared to v0.3.7. \
+  Now **saves 95% – 99% of time** compared to v0.3.7. \
   ⏱️ Example: 450,000 zoning cells \
   → Reduced from **13 minutes** → **7 seconds**
 * ESRI Shapefile export: \
-  Now **80% – 90% faster** compared to v0.3.7. \
+  Now **saves 80% – 90% of time** compared to v0.3.7. \
   ⏱️ Example: 450,000 zoning cells \
   → Reduced from **2 minutes** → **4 seconds**
 
@@ -76,6 +92,7 @@ See the benchmark comparison below:
 ### Removed
 
 * *Center* (a non-spatial field) — Centroid position in in-game coordinates is no longer needed.
+* *POI (an Object value)* — Replaced by four sub-categories, namely *POIPrivate*, *POIPublic*, *POITransport* & *POIUtility*.
 
 ## 0.3.7
 
