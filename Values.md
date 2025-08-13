@@ -54,7 +54,7 @@ See the sections below for feature-specific lists.
 | ----- | ------- | ---- |
 | Bus   | 1.0+    | The roads with bus lanes. |
 | Highway | 0.1+  |      |
-| Large | 0.1+    | Large roads. *Defined by the [Road Classification](https://github.com/taipei-native/Carto/wiki/Home#road-road-classification) option.* |
+| Large | 0.1+    | Large roads. *Defined by the [Road Classification](https://github.com/taipei-native/Carto/wiki/Home#road-classification) option.* |
 | Medium | 0.1+   | Medium roads. *Defined by the Road Classification option.* |
 | Pathway | 0.1+  |      |
 | Runway | 1.0+   |      |
