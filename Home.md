@@ -5,7 +5,7 @@
         <img alt="Carto Logo" src="./src/Banner-Bright.png" width=300>
     </picture>
     <br />
-    [[中文|Home-zh]] · [[日本語|Home-ja]]
+    [[中文|Home-zh]]
 </p>
 
 **Carto** is a mod for *Cities: Skylines II* that extracts spatial data from your city and converts it into standard geospatial file formats. These files can be used in Geographic Information Systems (GIS) like QGIS or viewed online, allowing you to visualize and analyze your city like a real-world urban dataset.
@@ -39,7 +39,7 @@ This manual is organized into chapters covering each part of Carto’s workflow.
 
 ### Meet Carto 1.0
 
-*Taipei Native — August 12, 2025*
+*Taipei Native — August 15, 2025*
 
 After a long wait, Carto’s biggest update yet is here! Version 1.0 is a complete rewrite focused on performance improvements and new features. For full details, check out the [[Changelog]].
 
@@ -515,8 +515,8 @@ If you want to visualize the exported files but don’t have access to GIS softw
 
 * [mapshaper](https://mapshaper.org/) supports GeoJSON and Shapefile. You can import multiple layers and the file-loading process is efficient. (Recommended)
 * [geojson.io](https://geojson.io/) supports GeoJSON. You can edit the shape and change the color at the same time. (Recommended)
-* [Survey Transfer](https://app.surveytransfer.net/) supports GeoJSON, Shapefile, and GeoTIFF. The website requires you to register your account only with a 14-day free trial. (Not recommended)
 * [ArcGIS Online](https://maps.arcgis.com/apps/mapviewer/index.html) supports GeoJSON, Shapefile, and GeoTIFF. However, you have to purchase the license to access the features. (Not recommended if you don’t have a license.)
+* [Survey Transfer](https://app.surveytransfer.net/) supports GeoJSON, Shapefile, and GeoTIFF. The website requires you to register your account only with a 14-day free trial. (Not recommended)
 
 ### Use Carto data with geospatial libraries
 
@@ -532,7 +532,7 @@ You can find more information on this topic at [Awesome GIS](https://github.com/
 
 You can change the display of data like points of interest using Carto styles in tools like QGIS.
 
-* A classic street map using Area, Building, Network (Edge), POI, Terrain, and Water Bodies features:
+* A classic street map using Area, Building, Network (Boundary), POI, Terrain, and Water Bodies features:
 
   <img alt="Classic street map." src="./src/Example-1.png" width=600 />
 

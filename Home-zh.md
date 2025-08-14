@@ -5,7 +5,7 @@
         <img alt="Carto Logo" src="./src/Banner-Bright.png" width=300>
     </picture>
     <br />
-    [[English|Home]] · [[日本語|Home-ja]]
+    [[English|Home]]
 </p>
 
 **Carto** 是一個 Cities: Skylines II 的遊戲模組，能夠萃取遊戲中建造的城市的空間資訊，並輸出為地理空間檔案。這些資訊可用於分析與視覺化城市概況，並且可在地理資訊系統（GIS）或線上使用。
@@ -41,7 +41,7 @@
 
 *Taipei Native — 2025 年 8 月 15 日*
 
-經過了漫長的等待，Carto 截至目前為止最大的更新來啦！版本 1.0 除了將模組完全重寫之外，也包含了效能提升與全新功能，詳情請參閱 [[更新紀錄|Changelong-zh]] 。
+經過了漫長的等待，Carto 截至目前為止最大的更新來啦！版本 1.0 除了將模組完全重寫之外，也包含了效能提升與全新功能，詳情請參閱 [[更新紀錄|Changelog-zh]] 。
 
 ## 安裝
 
@@ -173,8 +173,8 @@ Carto 支援 3 種向量幾何與 4 種網格幾何欄位。
 
 | 名稱 | 版本 | 圖徵 | 類型 | 說明 |
 | ---- | ------- | ------- | ---- | ----------- |
-| 邊界 | 0.1+ | `區域`, `建築`, <br/>`網路`, `分區` | 多邊形 | 圖徵的外圍輪廓。<ul> <li>對 `建築` 圖徵而言，這表示建築的「碰撞區域」。</li> <li>對 `網路` 圖徵而言，這表示網路的「占地範圍」。</li> </ul> |
-| 中心線 | 0.1+ | `網路`, <br/>`路線` | 線 | 網路的中心線，常用於路網分析。 |
+| 邊界 | 0.1+ | `區域`、`建築`、<br/>`網路`、`分區` | 多邊形 | 圖徵的外圍輪廓。<ul> <li>對 `建築` 圖徵而言，這表示建築的「碰撞區域」。</li> <li>對 `網路` 圖徵而言，這表示網路的「占地範圍」。</li> </ul> |
+| 中心線 | 0.1+ | `網路`、<br/>`路線` | 線 | 網路的中心線，常用於路網分析。 |
 | 位置 | 0.3+ | `興趣點` | 點 | 圖徵的地理位置。 |
 
 #### 網格
@@ -195,123 +195,123 @@ Carto 支援多達 40 種屬性。**網格圖徵並沒有屬性。**
 
 | 名稱 | 版本 | 圖徵 | 型別 | 輸出名稱 | 說明 |
 | ---- | ------- | ------- | --------- | ---- | ----------- |
-| 地址 | 0.2+ | `建築`、`興趣點` | 複合（字串、整數） | Address | The in-game address of the structure. This attribute is a **composite attribute**. Three fields will be exported: <ul> <li>GeoJSON: `Address_District`, `Address_Street`, `Address_Number`.</li> <li>Shapefile: `Addr_dist`, `Addr_strt`, `Addr_nmbr`.</li> </ul> The objects doesn’t belong any districts will be classified as **(Unincorporated Area)**, and the ones without a house number are assigned the default of 0. |
-| 年齡 | 1.0+     | `區域`、`建築` | 浮點數 | Age | The average resident age in **years**. |
-| 面積 | 0.1+    | `區域`  | 浮點數 | Area | The total area in **square meters** (m²). |
-| 資產 | 0.1+   | `建築`、`網路` | 字串 | Asset | The title of the asset. |
-| 品牌 | 0.2+   | `建築` | 字串 | Brand | The name of the enterprise renting the property. |
-| 分類 | 0.1+ | `建築`、`網路`、<br/>`興趣點` | 字串 | Category | The sub-type of the in-game objects. <ul> <li>See the [Category List](Values#category) for all possible values.</li> <li>A feature can have multiple categories when the [Category Display Mode](#display-modes) dropdown is set to *All*. These values are separated by commas.</li> </ul> |
-| 顏色 | 0.1.1+  | `路線`、`分區` | 字串 | Color | The route or zoning color. <br/>When the [Use Zone Color Changer’s Colors](#use-zone-color-changers-colors) option is enabled, the value will be replaced by the mod’s current settings.  |
-| 公司 | 0.2.2+ | `區域` | 整數 | Company | Number of companies in the area. <br/>Carto regards a factory or a store as one company, even under the same brand. |
-| 密度 | 0.1.1+ | `分區` | 字串 | Density | The development intensity of the zoning type. <br/>Values: <ul> <li>`Generic` — *Unspecified*</li> <li>`Low`</li> <li>`Medium`</li> <li>`High`</li> </ul> |
-| 方向 | 0.1+ | `網路` | 字串 | Direction | The direction in which vehicles move. <br/>Values: <ul> <li>`Both`</li> <li>`Backward`</li> <li>`Forward`</li> </ul> |
-| 高程 | 0.1+ | `建築`, `網路` | 浮點數 | Elevaton | The average elevation in **meters** (m). |
-| 員工 | 0.2+ | `區域`, `建築` | 整數 | Employee | The number of workers *employed* in the area. <br/>[See Labor vs. Employee.](#employee-labor-disambiguation) |
-| 形式 | 0.1+    | `網路` | 字串 | Form | The form of the network. <br/>Values: <ul> <li>`Normal` — *Ground level*</li> <li>`Elevated`</li> <li>`Tunnel`</li> </ul> |
-| 家庭 | 0.2+ | `區域`, `建築` | 整數 | Household | The number of households. <br/>When the [Count Homeless Residents](#count-homeless-residents) option is enabled, the homeless living in the parks are included. |
-| 勞工 | 1.0+   | `區域`, `建築` | 整數 | Labor | The number of employed residents. <br/>[See Labor vs. Employee.](#employee-labor-disambiguation) |
-| 車道 | 1.0+    | `網路` | 整數 | Lane | The number of motorized vehicle lanes. |
-| 長度 | 0.1+  | `網路`, `路線` | 浮點數 | Length | The length in **meters** (m). |
-| 等級 | 0.2+   | `建築` | 整數 | Level | The building upgrade level. |
-| 速限 | 1.0+   | `網路` | 浮點數 | Limit | The speed limit in **kilometers per hour** (km/h). |
-| 車型 | 1.0+   | `路線` | 字串 | Model | The asset title of the vehicles on the route. |
-| 名稱 | 0.1+    | `區域`, `建築`, <br/>`網路`, `興趣點`, <br/>`路線`, `分區` | 字串 | Name | The name of the feature. |
-| 物體 | 0.1+  | `區域`, `建築`, <br/>`網路`, `興趣點`, <br/>`路線`, `分區` | 字串 | Object | The general classification of in-game objects. <br/>See the [Object List](Values#object) for all possible values. |
-| 乘客 | 1.0+ | `路線` | 整數 | Passenger | The number of the passengers. |
-| 產品 | 0.2+ | `建築` | 字串 | Product | The merchandise sold by stores or factories. |
-| 利潤 | 1.0+  | `區域`, `建築` | 浮點數 | Profit | The average profit of companies in **¢ per month** (¢/month). |
-| 居民 | 0.2+ | `區域`, `建築` | 整數／複合（整數） | Resident | The number of residents. <ul> <li>When the [Count Homeless Residents](#count-homeless-residents) option is enabled, the homeless living in the parks are included.</li> <li>Split by gender if [Separate by Gender](#separate-by-gender) is enabled:</li> <ul> <li>GeoJSON: `Resident_Female`, `Resident_Male`</li> <li>Shapefile: `Rsdt_fmle`, `Rsdt_male`</li> </ul> </ul> |
-| 路線 | 1.0+   | `路線` | 字串 | Route | The route number or acronym. <br/>When the [Use Extended Transport Manager Acronyms](#use-extended-transport-manager-acronyms) option is enabled, the values are replaced by those defined in Extended Transport Manager. |
-| 性別比 | 1.0+ | `區域`, `建築` | 浮點數 | SexRatio | The male-to-female ratio in **percentage** (%). |
-| 站點 | 1.0+    | `路線` | 整數 | Stop | The number of stops on the route. |
-| 風格 | 0.1.1+  | `建築`, `分區` | 字串 | Theme | The style of the assets. <br/>When [Treat Asset Packs as Themes](#treat-asset-packs-as-themes) option is enabled, the asset pack names are included. |
-| 運輸 | 1.0+ | `路線` | 字串 | Transport | The transport mode of the route. <br/>See the [Transport List](Values#transport) for all possible values. |
-| 解鎖 | 0.1+ | `區域` | 布林／整數 | Unlocked | The purchase status of the map tiles. <ul> <li>When exported to GeoJSON: 布林 (`true`, `false`)</li> <li>When exported to Shapefile: 整數 (`1`, `0`)</li> </ul> |
-| 使用率 | 1.0+   | `路線` | 浮點數 | Usage | The usage rate of the route in **percentage** (%). |
-| 載具 | 1.0+ | `路線` | 整數 | Vehicle | The number of the vehicles on the route. |
-| 車流 | 1.0+  | `網路` | 浮點數 | Volume | The traffic volume in **cars per hour** (cars/h) at **12PM**. |
-| 薪資 | 1.0+    | `區域`, `建築` | 浮點數 | Wage | The average wage of labors in **¢ per month** (¢/month). <br/>When [Include Only Taxable Income](#include-only-taxable-income) option is enabled, shows taxable income instead of gross. |
-| 重量 | 1.0+  | `路線` | 整數 | Weight | The total cargo weight in **grams** (g). |
-| 寬度 | 0.1+   | `網路` | 浮點數 | Width | The width in **meters** (m). |
-| 分區名稱 | 1.0+    | `建築` | 字串 | Zone | The name of the zoning type. |
-| 分區 | 0.2+  | `建築`, `分區` | 字串 | Zoning | The classification of designated development purposes. <br/>Values: <ul> <li>`None`</li> <li>`Commercial`</li> <li>`Industrial`</li> <li>`Office`</li> <li>`Residential`</li> </ul> A feature can have multiple categories when the [Zoning Display Mode](#display-modes) dropdown is set to *All*. These values are separated by commas. |
+| 地址 | 0.2+ | `建築`、`興趣點` | 複合（字串、整數） | Address | 結構物的遊戲內地址。這是一個**複合屬性**，實際上將輸出三個欄位： <ul> <li>GeoJSON：`Address_District`、`Address_Street`、`Address_Number`。</li> <li>Shapefile：`Addr_dist`、`Addr_strt`、`Addr_nmbr`。</li> </ul> 不屬於任何一個行政區的地址將被標示為「**(非建制區域)**」，而沒有門牌號碼的地址將被標註為 0。 |
+| 年齡 | 1.0+     | `區域`、`建築` | 浮點數 | Age | 居民的<u>平均</u>年齡。 |
+| 面積 | 0.1+    | `區域`  | 浮點數 | Area | 以**平方公尺**（m²）計算的總面積。 |
+| 資產 | 0.1+   | `建築`、`網路` | 字串 | Asset | 資產名稱。 |
+| 品牌 | 0.2+   | `建築` | 字串 | Brand | 租用建築的企業名稱。 |
+| 分類 | 0.1+ | `建築`、`網路`、<br/>`興趣點` | 字串 | Category | 遊戲內物體的進一步分類。 <ul> <li>所有可能的數值請參考[分類列表](Values-zh#分類)。</li> <li>當[分類顯示模式](#display-modes)被設為「所有」時，各數值間將以逗號分隔。</li> </ul> |
+| 顏色 | 0.1.1+  | `路線`、`分區` | 字串 | Color | 路線或分區顏色。<br/>開啟[使用 Zone Color Changer 分區顏色](#use-zone-color-changers-colors)時，顏色將被替換為該模組之設定。 |
+| 公司 | 0.2.2+ | `區域` | 整數 | Company | 公司數量。 <br/>Carto 將一棟使用中的商業或工業建築視為一間公司，無論建築是否由同一品牌經營。 |
+| 密度 | 0.1.1+ | `分區` | 字串 | Density | 分區類型的發展強度。 <br/>所有數值：<ul> <li>`Generic` — 通用，無區分</li> <li>`Low`</li> <li>`Medium`</li> <li>`High`</li> </ul> |
+| 方向 | 0.1+ | `網路` | 字串 | Direction | 載具行進的方向。 <br/>所有數值：<ul> <li>`Both`</li> <li>`Backward`</li> <li>`Forward`</li> </ul> |
+| 高程 | 0.1+ | `建築`、`網路` | 浮點數 | Elevaton | 以**公尺**（m）計算的平均高程。 |
+| 員工 | 0.2+ | `區域`、`建築` | 整數 | Employee | 當地受雇工人的數量。 <br/>參見[勞工 vs. 員工](#employee-labor-disambiguation)。 |
+| 形式 | 0.1+    | `網路` | 字串 | Form | 網路的格式。 <br/>所有數值：<ul> <li>`Normal` — 平面</li> <li>`Elevated`</li> <li>`Tunnel`</li> </ul> |
+| 家庭 | 0.2+ | `區域`、`建築` | 整數 | Household | 家庭數量。 <br/>開啟[計入無家可歸者](#count-homeless-residents)時，將納入無家可歸者的家庭數量。 |
+| 勞工 | 1.0+   | `區域`、`建築` | 整數 | Labor | 當地受雇居民的數量。 <br/>參見[勞工 vs. 員工](#employee-labor-disambiguation)。 |
+| 車道 | 1.0+    | `網路` | 整數 | Lane | 機動車輛車道的數量。 |
+| 長度 | 0.1+  | `網路`、`路線` | 浮點數 | Length | 以**公尺**（m）計算的長度。 |
+| 等級 | 0.2+   | `建築` | 整數 | Level | 建築升級進度。 |
+| 速限 | 1.0+   | `網路` | 浮點數 | Limit | 以**每小時公里數**（km/h）計算的速度限制。 |
+| 車型 | 1.0+   | `路線` | 字串 | Model | 路線所使用的車型資產名稱。 |
+| 名稱 | 0.1+    | `區域`、`建築`、<br/>`網路`、`興趣點`、<br/>`路線`、`分區` | 字串 | Name | 圖徵名稱。 |
+| 物體 | 0.1+  | `區域`、`建築`、<br/>`網路`、`興趣點`、<br/>`路線`、`分區` | 字串 | Object | 遊戲內物體的概括分類。 <br/>所有可能的數值請參考[物體列表](Values-zh#物體)。 |
+| 乘客 | 1.0+ | `路線` | 整數 | Passenger | 乘客數量。 |
+| 產品 | 0.2+ | `建築` | 字串 | Product | 店鋪或工廠生產的商品。 |
+| 利潤 | 1.0+  | `區域`、`建築` | 浮點數 | Profit | 以**每月收入**（₡/month）計算的公司<u>平均</u>利潤。 |
+| 居民 | 0.2+ | `區域`、`建築` | 整數／複合（整數） | Resident | 居民數量。 <ul> <li>開啟[計入無家可歸者](#count-homeless-residents)時，將納入無家可歸者的居民數量。</li> <li>開啟[依性別統計](#separate-by-gender)時，將變為複合屬性，並輸出以下欄位：</li> <ul> <li>GeoJSON：`Resident_Female`、`Resident_Male`</li> <li>Shapefile：`Rsdt_fmle`、`Rsdt_male`</li> </ul> </ul> |
+| 路線 | 1.0+   | `路線` | 字串 | Route | 路線編號或縮寫。 <br/>開啟[使用 Extended Transport Manager 縮寫](#use-extended-transport-manager-acronyms)時，編號將被替換為該模組之設定。 |
+| 性別比 | 1.0+ | `區域`、`建築` | 浮點數 | SexRatio | 以**百分比**（%）計算的男性人口對女性人口比例。 |
+| 站點 | 1.0+    | `路線` | 整數 | Stop | 路線的站點數量。 |
+| 風格 | 0.1.1+  | `建築`、`分區` | 字串 | Theme | 資產的風格。 <br/>開啟[納入資產包](#treat-asset-packs-as-themes)時，Carto 將資產包視為風格，並將其名稱列入屬性欄位中。|
+| 運輸 | 1.0+ | `路線` | 字串 | Transport | 路線的運輸模式。 <br/>所有可能的數值請參考[運輸列表](Values-zh#運輸)。 |
+| 解鎖 | 0.1+ | `區域` | 布林／整數 | Unlocked | 地圖區塊的購買狀態。 <ul> <li>輸出為 GeoJSON 時：布林 (`true`、`false`)</li> <li>輸出為 Shapefile 時：整數 (`1`、`0`)</li> </ul> |
+| 使用率 | 1.0+   | `路線` | 浮點數 | Usage | 以**百分比**（%）計算的路線使用率。 |
+| 載具 | 1.0+ | `路線` | 整數 | Vehicle | 路線上的載具數量。 |
+| 車流 | 1.0+  | `網路` | 浮點數 | Volume | **中午 12 時**的**每小時**車流量（car/h）。 |
+| 薪資 | 1.0+    | `區域`、`建築` | 浮點數 | Wage | 勞工的**每月平均薪資**（₡/month）。 <br/>開啟[僅計入應納稅所得](#include-only-taxable-income)時，將總所得替換為應納稅所得。 |
+| 重量 | 1.0+  | `路線` | 整數 | Weight | 以**公克**（g）計算的貨物重量。 |
+| 寬度 | 0.1+   | `網路` | 浮點數 | Width | 以**公尺**（m）計算的寬度。 |
+| 分區名稱 | 1.0+    | `建築` | 字串 | Zone | 分區類型的名稱。 |
+| 分區 | 0.2+  | `建築`、`分區` | 字串 | Zoning | 指定的開發用途。<br/>所有數值：<ul> <li>`None`</li> <li>`Commercial`</li> <li>`Industrial`</li> <li>`Office`</li> <li>`Residential`</li> </ul>當[分區顯示模式](#display-modes)被設為「所有」時，各數值間將以逗號分隔。 |
 
 > [!IMPORTANT]
-> **Coming from version 0.x?** \
-> The *Height* attribute has been renamed to **Elevation** to better reflect its meaning and to align with the raster geometry term.
+> **你是來自 0.x 版本的使用者嗎？** \
+> 「高度」欄位已更名為**高程**屬性，使其定義更加準確。
 
 <a id="employee-labor-disambiguation"></a>
 
 > [!TIP]
-> Difference between Employee and Labor:
+> 勞工與員工屬性的區別：
 >
-> * **Employee** — Number of people *working in* the area or building.
-> * **Labor** — Number of employed people *living in* the area or building.
+> * **員工** — 在區域或建築內**就業**的人數。
+> * **勞工** — 在區域或建築內**居住**的就業者人數。
 
 ## 投影設定
 
-The fourth tab is the **Projection** tab, where you can configure how your map data is projected onto real-world coordinates. To achieve accurate geospatial alignment, two key pieces of information are required: the coordinates of the map center and the **coordinate reference system** (CRS).
+第四個分頁是**投影**分頁，在此可調整空間資料的投影中心與坐標參考系統（CRS）。
 
-By default, Carto uses **WGS84**, but you can also select **UTM** (Universal Transverse Mercator) or define a custom **Transverse Mercator** projection.
+Carto 預設使用 **WGS84**，但你也可以選擇 **UTM**（通用橫麥卡托投影）或自訂的**橫麥卡托投影**。
 
 ### WGS84
 
-![The Projection tab in WGS84 mode.](./src/Tab-Projection-zh.png)
+![WGS84 模式的投影分頁。](./src/Tab-Projection-zh.png)
 
-In WGS84 mode, you must enter the *longitude* (X coordinate) and *latitude* (Y coordinate) of your map center. You can use online tools like Google Maps to determine these coordinates. Leaving both values at `0` disables projection.
+在 WGS84 模式下，你必須輸入地圖中心的經度（X 坐標）與緯度（Y 坐標）。如果沒有特定要投影的地點，兩欄填 `0` 即可。
 
-To find coordinates, right-click any location on Google Maps, then copy the coordinates that display.
+你可以透過 Google Maps 找出一個地點的經緯度。如下圖所示，在地圖空白處點擊右鍵後，選擇選單中的數字串即可複製其坐標。請注意圖中的坐標順序為「緯度、經度」（即 Y 坐標、X 坐標）。
 
-![Copying the coordinate on Google Maps.](./src/Projection-Google-Maps-zh.png)
+![由 Google Maps 複製坐標。](./src/Projection-Google-Maps-zh.png)
 
 > [!NOTE]
-> While listed under the *Projection* dropdown, WGS84 is **not technically a projection**. \
-> It refers to a *Geographic Coordinate System* (GCS) based on the WGS84 datum.
+> 儘管列在「投影」選單中，**WGS84 實際上並不是一種投影法**。 \
+> 它是對「基於 WGS84 大地基準的地理坐標系統」的簡便稱呼。
 
 ### UTM
 
-![The Projection tab in UTM mode.](./src/Tab-Projection-UTM-zh.png)
+![UTM 模式的投影分頁。](./src/Tab-Projection-UTM-zh.png)
 
-This mode uses the WGS84 / UTM projection system (EPSG codes: `32601–32660` for the northern hemisphere and `32701–32760` for the southern hemisphere). In addition to map center coordinates, you need to specify:
+UTM 模式使用 WGS84 / UTM 投影法（北半球為 EPSG: `32601-32660`、南半球為 EPSG: `32701-32760`），除了坐標外你還需要提供：
 
-* Hemisphere (northern or southern)
-* UTM zone number
+* 坐標所在的半球
+* UTM 分區編號
 
-Learn more: [Wikipedia – UTM](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system)
+瞭解詳情：[維基百科 – UTM](https://zh.wikipedia.org/wiki/通用横轴墨卡托投影)
 
-### Transverse Mercator
+### 橫麥卡托投影
 
-![The Projection tab in Transverse Mercator mode.](./src/Tab-Projection-TM-zh.png)
+![橫麥卡托投影模式的投影分頁。](./src/Tab-Projection-TM-zh.png)
 
-This mode allows full control over projection parameters using a custom [Transverse Mercator projection](https://en.wikipedia.org/wiki/Transverse_Mercator_projection) (TM). You’ll need to specify:
+你也可以使用自訂的[橫麥卡托投影](https://zh.wikipedia.org/wiki/橫軸麥卡托投影)。除了坐標外，你需要提供：
 
-* Reference ellipsoid
-* Projection origin coordinates (longitude and latitude)
-* False easting and false northing
-* Scale factor
-* (Optional) Helmert transformation parameters to convert the custom datum to WGS84
+* 參考橢球體
+* 投影原點坐標（經緯度）
+* 東距與北距偏移
+* 尺度係數
+* （選填）赫爾默特轉換（Helmert transformation）的參數，用於將目前的大地基準轉換至 WGS84。
 
-If you’re unsure of any values, check the OGC WKT (Well-Known Text) definition for your projection using [epsg.io](https://epsg.io) or [SpatialReference.org](https://spatialreference.org/).
+如果你不確定上述數值為何，你可以在 [epsg.io](https://epsg.io) 或 [SpatialReference.org](https://spatialreference.org/) 查看投影的 OGC WKT 投影法定義。
 
 > [!NOTE]
-> These sites may list incorrect transformation parameters—if in doubt, refer to your GIS software (e.g. QGIS, ArcGIS).
+> 上述網站可能會提供不正確的轉換係數。若對係數有疑問時，你可以與 GIS 軟體（如 QGIS、ArcGIS）內的資訊互相比對。
 
 > [!IMPORTANT]
-> Carto supports Transverse Mercator projections that meet the following criteria:
+> Carto 支援符合以下條件的橫麥卡托投影：
 >
-> * Uses **meters** (EPSG: 9001) as the linear unit and **degrees** (EPSG: 9102) as the angular unit.
-> * Defines the **X-axis as easting** (east) and the **Y-axis as northing** (north).
+> * 長度單位為**公尺**（EPSG: 9001），角度單位為**度**（EPSG: 9102）。
+> * **X 軸為東西向**（正方向往東），**Y 軸為南北向**（正方向往北）。
 
 > [!WARNING]
-> To reproject GeoTIFFs using a custom TM projection, Carto relies on the non-standard GDAL GeoKey [GeogTOWGS84GeoKey](https://github.com/opengeospatial/geotiff/issues/6) (ID: 2062). \
-> **Compatibility is not guaranteed.** Some GIS tools may not recognize or correctly interpret it.
+> 為將 GeoTIFF 投影至自訂的橫麥卡托投影中，Carto 使用了非標準的 GDAL 地理鍵 [GeogTOWGS84GeoKey](https://github.com/opengeospatial/geotiff/issues/6)（代號：2062）。 \
+> 在此情況下，**Carto 無法保證檔案的相容性** – 部分 GIS 工具可能無法讀取這類檔案。
 
 <details>
-<summary>Expand to view configuration examples.</summary>
+<summary>展開設定範例</summary>
 
-#### Example 1 - TWD97 / TM2 zone 121 (EPSG: 3826)
+#### 範例 1 － TWD97 橫麥卡托二度分帶［121 分帶］（EPSG: 3826）
 
-[**EPSG: 3826**](https://epsg.io/3826) is the official projection for Taiwan since the early 2000s. The WKT snippet looks like this:
+[**EPSG: 3826**](https://epsg.io/3826) 是臺灣自 2000 年代初以來常用的投影之一，其 WKT 定義如下：
 
 ```text
 PROJCS["TWD97 / TM2 zone 121",
@@ -337,19 +337,19 @@ PROJCS["TWD97 / TM2 zone 121",
     AUTHORITY["EPSG","3826"]]
 ```
 
-From this, we extract:
+據此，可獲得以下資訊：
 
-* Reference ellipsoid: `GRS 1980` (EPSG: 7019). Found under GEOGCS → DATUM → SPHEROID.
-* Origin longitude: `121`. Found in the PARAMETER with the name `central_meridian`.
-* Origin latitude: `0`. Found in the PARAMETER with the name `latitude_of_origin`.
-* False easting: `250000`. Found in the PARAMETER with the name `false_easting`.
-* False northing: `0`. Found in the PARAMETER with the name `false_northing`.
-* Scale factor: `0.9999`. Found in the PARAMETER with the name `scale_factor`.
-* Transform parameter: none. You can either leave it empty, or fill with `0 0 0 0 0 0 0`.
+* 參考橢球體：`GRS 1980`（EPSG: 7019）。可在 GEOGCS → DATUM → SPHEROID 中找到。
+* 原點經度：`121`。在名為 `central_meridian` 的 PARAMETER 屬性中找到。
+* 原點緯度：`0`。在名為 `latitude_of_origin` 的 PARAMETER 屬性中找到。
+* 東距偏移：`250000`。在名為 `false_easting` 的 PARAMETER 屬性中找到。
+* 北距偏移：`0`。在名為 `false_northing` 的 PARAMETER 屬性中找到。
+* 尺度係數：`0.9999`。在名為 `scale_factor` 的 PARAMETER 屬性中找到。
+* 轉換係數：無。你可以留空，或是填入 `0 0 0 0 0 0 0`。
 
-#### Example 2 - Hong Kong 1980 Grid System (EPSG: 2326)
+#### 範例 2 - 香港 1980 方格網（EPSG: 2326）
 
-[**EPSG: 2326**](https://epsg.io/2326) has this definition:
+[**EPSG: 2326**](https://epsg.io/2326) 是香港自 1980 年代以來常用的投影之一，其定義如下：
 
 ```text
 PROJCS["Hong Kong 1980 Grid System",
@@ -373,188 +373,191 @@ PROJCS["Hong Kong 1980 Grid System",
     AUTHORITY["EPSG","2326"]]
 ```
 
-* Reference ellipsoid: `International 1924` (EPSG: 7022)
-* Origin longitude: `114.178555555556`
-* Origin latitude: `22.3121333333333`
-* False easting: `836694.05`
-* False northing: `819069.8`
-* Scale factor: `1`
-* Transform parameter: `-162.619 -276.959 -161.764 0.067753 -2.243648 -1.158828 -1.094246`. Found under GEOGCS → DATUM → TOWGS84.
+可獲得以下資訊：
 
-#### Example 3 - Lunar Transverse Mercator
+* 參考橢球體：`International 1924`（EPSG: 7022）
+* 原點經度：`114.178555555556`
+* 原點緯度：`22.3121333333333`
+* 東距偏移：`836694.05`
+* 北距偏移：`819069.8`
+* 尺度係數：`1`
+* 轉換係數：`-162.619 -276.959 -161.764 0.067753 -2.243648 -1.158828 -1.094246`。可在 GEOGCS → DATUM → TOWGS84 中找到。
 
-Let’s say you’re building a city… on the Moon. There’s no EPSG code, and Carto doesn’t include lunar ellipsoids by default. Fortunately, the [Lunar Transverse Mercator (LTM)](https://doi.org/10.5066/P13YPWQD) system, released by USGS in 2024, provides a solution. To define a custom ellipsoid (e.g. the 2015 ellipsoid defined by IAU) in Carto:
+#### 範例 3 - 月球橫麥卡托投影
 
-1. Set **Reference Ellipsoid** to `Custom`.
-2. Enter `1737400` for the semi-major axis, and `0` for the inverse flattening.
+假設你的城市坐落於地球以外的星球上（例如月球）。你應該如何將城市投影至月球上呢？EPSG 中並沒有對應的投影法代號，而 Carto 中也沒有月球的橢球體…… 所幸 USGS（美國地質調查局）於 2024 年擬定的[月球橫麥卡托投影（LTM）](https://doi.org/10.5066/P13YPWQD)提供了解方。若要在 Carto 中使用自訂的橢球體（例如 IAU 定義的 2015 年月球橢球體），請參考下列步驟：
 
-Then, configure the rest of the projection parameters as per USGS documentation.
+1. 將**參考橢球體**設為`自訂`。
+2. 在「半長軸」輸入 `1737400`，在「扁平率倒數」輸入 `0`。
+
+接著再按照 USGS 的說明文件輸入其餘設定。
 
 </details>
 
 ## 雜項設定
 
-The final tab is the **Miscellaneous** tab, which includes additional configuration options grouped into three sections: *File*, *Geometry*, and *Attribute*.
+最後一個分頁是**雜項分頁**，這些設定根據其影響的項目分為三類：檔案、幾何和屬性。
 
-![The Miscellaneous tab](./src/Tab-Misc-zh.png)
+![雜項分頁。](./src/Tab-Misc-zh.png)
 
-### File options
+### 檔案
 
-* **Output Elevation** – Includes elevation (Z value) in each vector vertex. \
-  *Note: this may significantly increase the file size.*
-* **Output Minimized GeoJSON** – Removes unnecessary whitespace and line breaks from the GeoJSON output to reduce file size. \
-  *Note: Some GIS tools may have trouble reading minimized files.*
-* **Play Completion Sound** and **Show Completion Dialog** – Toggles for audio and visual notifications upon export completion.
+* **輸出高程** – 輸出每個坐標點的高程（Z 值）。 \
+  *注意：這可能會顯著增加檔案大小。*
+* **輸出最小化 GeoJSON** – 移除 GeoJSON 中無謂的空白與換行以壓縮檔案。 \
+  *注意：部分 GIS 工具可能無法讀取最小化 GeoJSON。*
+* **播放提示音效**及**顯示完成對話框** – 設定輸出完成後的音訊與視覺提示。
 
-### Geometry options
+### 幾何
 
-* **Export Inactive Routes** – Includes disabled transport routes in the export.
-* **Export Service Upgrade Building POIs** – Exports service upgrade buildings as individual POI features.
-* **Export Unzoned Cells** – Exports all zoning cells, including unzoned ones. This may **greatly increase the file size** depending on the save data.
+* **輸出關閉路線** – 輸出目前關閉的路線。
+* **輸出子建築興趣點** – 將服務升級子建築輸出為獨立興趣點圖徵。
+* **輸出無分區單元** – 輸出所有分區單元，即使沒有指定分區。 \
+  *注意：根據存檔情況，這可能會大幅增加檔案大小。*
 
-### Attribute options
+### 屬性
 
 <a id="calculate-map-tile-statistics"></a>
 
-* **Calculate Map Tile Statistics** – Generates statistical data for each map tile, including attributes: \
-  `Age`, `Company`, `Employee`, `Household`, `Labor`, `Profit`, `Resident`, `Sex Ratio` & `Wage`. \
-  *Disabling this produces results compatible with version 0.x.*
+* **計算地圖區塊統計資訊** – 為每個地圖區塊圖徵計算以下屬性數值： \
+  `年齡`、`公司`、`員工`、`家庭`、`勞工`、`利潤`、`居民`、`性別比`與`薪資`。 \
+  *關閉此選項以獲得與 0.x 版本一致的結果。*
 
 <a id="count-homeless-residents"></a>
 
-* **Count Homeless Residents** – Includes homeless citizens in the `Household` and `Resident` attributes. \
-  *Since game version 1.2.0f1 (December 11, 2024), [the homeless citizens are considered as valid population](https://forum.paradoxplaza.com/forum/threads/detailers-patch-2-1-2-0f1-patch-notes.1720277). Disable this for compatibility with earlier versions.*
+* **計入無家可歸者** – 計算`家庭`與`居民`屬性時，加入無家可歸者的數量。 \
+  *自遊戲 1.2.0f1 版本（2024 年 12 月 11 日）以來，[無家可歸者被視為城市的有效人口](https://forum.paradoxplaza.com/forum/threads/detailers-patch-2-1-2-0f1-patch-notes.1720277)。關閉此選項以獲得與先前版本一致的結果。*
 
 <a id="display-modes"></a>
 
-* **Display Mode** dropdowns, namely: \
-  *Category: Building Display Mode*, *Category: Network Display Mode*, *Category: POI Display Mode*, and *Zoning: Display Mode*. \
-  *All* exports all valid categories (comma-separated); *Single* exports only the most appropriate one per feature.
+* **顯示模式**選單，包含以下選項： \
+  *分類：建築顯示模式*、*分類：網路顯示模式*、*分類：興趣點顯示模式* 與 *分區：顯示模式*。 \
+  `所有`將輸出所有適用的類別，並以逗號分隔；`單一`將輸出最適合該圖徵的類別。
 
 <a id="road-classification"></a>
 
-* **Category: Road Classification** – Defaults to *Vanilla*, which uses the game’s built-in hierarchy. \
-  Other options include *Speed Limit* and *Width*, defined as:
+* **分類：道路分級方式** – 預設為`原版`，使用遊戲預設的分級方式。 \
+  其他選項包含`速限`與`路幅`，其定義如下表所示：
 
-  | Category | Speed Limit (km/h) | Width (m) |
-  | -------- | -----------------: | --------: |
-  | `Small`  |               < 50 |      < 24 |
-  | `Medium` |              50–60 |     24–32 |
-  | `Large`  |               ≥ 60 |      ≥ 32 |
+  | 分類 | 速限（km/h） | 路幅（m） |
+  | -------- | ------: | --------: |
+  | `Small`  |    < 50 |      < 24 |
+  | `Medium` |   50–60 |     24–32 |
+  | `Large`  |    ≥ 60 |      ≥ 32 |
 
 <a id="treat-pets-as-passengers"></a>
 
-* **Passenger: Treat Pets as Passengers** – Includes pets when calculating total passenger counts per route. \
-  *Yes, the game does count pets as passengers (as of version 1.3.3f1).*
+* **乘客：計入寵物** – 將寵物視為一般乘客，加入路線的乘客總量中。 \
+  *是的，遊戲將寵物視為一般乘客（截至 1.3.3f1 版本）。*
 
 <a id="separate-by-gender"></a>
 
-* **Resident: Separate by Gender** – Splits the Resident attribute into two fields for male and female populations.
-  * GeoJSON field names: `Resident_Female` & `Resident_Male`.
-  * Shapefile field names: `Rsdt_fmle` & `Rsdt_male`.
+* **居民：依性別統計** – 將`居民`屬性分為女性與男性兩欄統計。
+  * GeoJSON 欄位名稱：`Resident_Female` 與 `Resident_Male`。
+  * Shapefile 欄位名稱：`Rsdt_fmle` 與 `Rsdt_male`。
 
 <a id="treat-asset-packs-as-themes"></a>
 
-* **Theme: Treat Asset Packs as Themes** – Assigns the same Theme attribute to all buildings and zoning cells from the same asset pack, using the pack’s name.
+* **風格：納入資產包** – 使用資產包名稱為建築或分區單元指定`風格`屬性。
 
 <a id="include-only-taxable-income"></a>
 
-* **Wage: Include Only Taxable Income** – Replaces gross income with taxable income in the Wage attribute. \
-  Formula: Taxable Income = Gross Income − Exemptions. \
-  *The table of each education level’s exemption, as of game version 1.3.3f1:*
+* **薪資：僅計入應納稅所得** – 將總所得替換為應納稅所得。 \
+  公式：應納稅所得 = 總所得 − 免稅額 \
+  *截至 1.3.3f1 版本，各教育水準居民的免稅額：*
 
-  | Education Level | Exemption (¢/month) |
-  | --------------- | ------------------: |
-  | Uneducated      |              ¢ 1500 |
-  | Poorly educated |              ¢ 1800 |
-  | Educated        |              ¢ 2100 |
-  | Well educated   |              ¢ 2400 |
-  | Highly educated |              ¢ 2700 |
+  | 教育水準 | 免稅額（₡／月） |
+  | ------- | -------------: |
+  | 未受教育 |         ₡ 1500 |
+  | 教育不良 |         ₡ 1800 |
+  | 受過教育 |         ₡ 2100 |
+  | 教育良好 |         ₡ 2400 |
+  | 高等教育水準 |      ₡ 2700 |
 
-#### Mod Integration
+#### 模組整合
 
-These options only appear when the respective mods are detected.
+以下設定僅會在偵測到對應模組後出現：
 
 <a id="use-zone-color-changers-colors"></a>
 
-* **Color: Use Zone Color Changer Colors** – Appears when [Zone Color Changer](https://mods.paradoxplaza.com/mods/81568/Windows) ([GitHub](https://github.com/JadHajjar/ZoneColorChanger-CSII)) is loaded. \
-  *Overrides zoning colors with those defined by the mod.*
+* **顏色：使用 Zone Color Changer 分區顏色** – 當 [Zone Color Changer](https://mods.paradoxplaza.com/mods/81568/Windows) ([GitHub](https://github.com/JadHajjar/ZoneColorChanger-CSII)) 載入後出現。 \
+  *將分區的顏色欄位替換為 Zone Color Changer 模組中指定的色彩。*
 
 <a id="use-extended-transport-manager-acronyms"></a>
 
-* **Route: Use Extended Transport Manager Acronyms** – Appears when [Extended Transport Manager](https://mods.paradoxplaza.com/mods/74238/Windows) ([GitHub](https://github.com/klyte45/CS2-ExtendedTransportManager)) is loaded. \
-  *Replaces route numbers with the acronyms defined by the mod.*
+* **路線：使用 Extended Transport Manager 縮寫** – 當 [Extended Transport Manager](https://mods.paradoxplaza.com/mods/74238/Windows) ([GitHub](https://github.com/klyte45/CS2-ExtendedTransportManager)) 載入後出現。 \
+  *將路線的路線欄位替換為 Extended Transport Manager 模組指定的縮寫。*
 
 ## 輸出檔案
 
-Click **Export Files** on the General tab to export in-game objects and data. Once the export finishes, click **Open Export Directory** to access the output folder (`C:\Users\<UserName>\AppData\LocalLow\Colossal Order\Cities Skylines II\ModsData\Carto`). Since Carto can only collect the relevant data after a save is loaded or an editor is launched, *Export Files remains disabled until the condition is met.*
+點擊一般分頁中的「**輸出檔案**」按鈕即可輸出檔案。輸出完成後，點擊「**檢視輸出位置**」按鈕即可開啟輸出的資料夾（預設為 `C:\Users\<UserName>\AppData\LocalLow\Colossal Order\Cities Skylines II\ModsData\Carto`）。由於 Carto 僅能在存檔或編輯器載入後收集必要的資訊，因此「輸出檔案」按鈕在載入前無法選取。
 
-You can reset all settings by clicking **Reset Settings**. To prevent accidental clicks, a confirmation dialog displays.
+點擊「**重置設定**」按鈕可重置所有設定。為防止誤觸，點擊後將會出現一個確認視窗。
 
 ## 輸出完了，然後呢？
 
-After you export the files, how do you view and use the data?
+檔案輸出完成後，你應該如何使用與檢視這些資料呢？
 
-### Use Carto data with GIS software
+### GIS 軟體
 
-We recommend GIS software because it provides not only a powerful platform to view and edit the data, but also a set of tools to perform in-depth geographical analysis:
+GIS 軟體是最為推薦的途徑，因為它不僅是檢視與編輯空間資料的平臺，也提供了一系列深度分析的工具。
 
-* [QGIS](https://www.qgis.org/) is free, open-source software with numerous plug-ins developed and maintained by volunteers, which is why it’s recommended. Here’s a [[step-by-step tutorial|Tutorial]] to export maps with Carto and QGIS.
-* [ArcGIS Pro](https://pro.arcgis.com/en/pro-app/latest/get-started/get-started.htm) is paid software developed by Esri. Compared to its online version (ArcGIS Online), the desktop version has many more analysis tools you can choose from (recommended if you have a license).
+* [QGIS](https://www.qgis.org/) 是一款免費、開源的軟體，且擁有眾多由志願者維護的插件，是 Carto 最推薦的平臺。詳情請參考[使用 Carto 與 QGIS 製作地圖](Tutorial-zh)的教學。
+* [ArcGIS Pro](https://pro.arcgis.com/en/pro-app/latest/get-started/get-started.htm) 是 Esri 開發的付費軟體。與其線上版本（ArcGIS Online）相比，桌面版本提供了更多分析工具。（如果你有使用憑證的話，推薦）
 
-### Use Carto data with online viewers
+### 線上檢視器
 
-If you want to visualize the exported files but don’t have access to GIS software, you can use these sites to upload and view your geospatial data:
+如果你想要檢視輸出的檔案，卻苦於無法使用 GIS 軟體，你可以參考下列的網站：
 
-* [mapshaper](https://mapshaper.org/) supports GeoJSON and Shapefile. You can import multiple layers and the file-loading process is efficient. (Recommended)
-* [geojson.io](https://geojson.io/) supports GeoJSON. You can edit the shape and change the color at the same time. (Recommended)
-* [Survey Transfer](https://app.surveytransfer.net/) supports GeoJSON, Shapefile, and GeoTIFF. The website requires you to register your account only with a 14-day free trial. (Not recommended)
-* [ArcGIS Online](https://maps.arcgis.com/apps/mapviewer/index.html) supports GeoJSON, Shapefile, and GeoTIFF. However, you have to purchase the license to access the features. (Not recommended if you don’t have a license.)
+* [mapshaper](https://mapshaper.org/) 支援 GeoJSON 與 Shapefile 格式。該網站支援多圖層檢視，且載入速度很快。（推薦）
+* [geojson.io](https://geojson.io/) 支援 GeoJSON。該網站支援編輯圖形邊界，並允許設定簡單的樣式。（推薦）
+* [ArcGIS Online](https://maps.arcgis.com/apps/mapviewer/index.html) 支援 GeoJSON、Shapefile 與 GeoTIFF，但是需要購買使用憑證。（除非你有憑證，否則不推薦）
+* [Survey Transfer](https://app.surveytransfer.net/) 支援 GeoJSON、Shapefile 與 GeoTIFF。該網站僅提供新註冊帳號 14 天免費試用。（不推薦）
 
-### Use Carto data with geospatial libraries
+### 程式套件
 
-If you want to develop an application that works with the data, consider these libraries:
+如果你想要開發使用 Carto 輸出資料的應用程式，你可以參考下列的套件：
 
-* [GDAL](https://github.com/OSGeo/gdal) is a library that serves as a convertor between multiple geospatial data formats.
-* [GeoPandas](https://github.com/geopandas/geopandas) is a Python library where you can access data by the class `GeoDataFrame`.
-* [sf](https://github.com/r-spatial/sf) is an R library where you can access data by the class `sf` (simple feature).
+* [GDAL](https://github.com/OSGeo/gdal) 是地理空間檔案格式的轉換器。
+* [GeoPandas](https://github.com/geopandas/geopandas) 是一個 Python 套件，你可以使用 `GeoDataFrame` 類別存取圖徵。
+* [sf](https://github.com/r-spatial/sf) 是一個 R 套件，你可以使用 `sf` 類別存取圖徵。
 
-You can find more information on this topic at [Awesome GIS](https://github.com/sshuair/awesome-gis).
+更多資訊請參閱 [Awesome GIS](https://github.com/sshuair/awesome-gis)。
 
 ## 使用範例
 
-You can change the display of data like points of interest using Carto styles in tools like QGIS.
+你可以在 QGIS 等軟體中對各種圖徵套用樣式，如下方展示的範例：
 
-* A classic street map using Area, Building, Network (Edge), POI, Terrain, and Water Bodies features:
+* 一張經典街道圖，使用區域、建築、網路、興趣點、地形、水體等圖徵：
 
-  <img alt="Classic street map." src="./src/Example-1.png" width=600 />
+  <img alt="經典的街道圖。" src="./src/Example-1.png" width=600 />
 
-* A map showing the output value of each district in the city, using Area features only: \
-  *The ouput value is defined as Company attribute × Profit attribute.*
+* 展示城市中各行政區產出值的地圖，僅使用區域圖徵： \
+  *產出值定義為 公司 × 利潤。*
 
-  <img alt="Economy report map." src="./src/Example-2.png" width=600 />
+  <img alt="經濟報告地圖。" src="./src/Example-2.png" width=600 />
 
-* A map showing the fierce competition of the beverage industry in the city, using Area, Building, and Water Bodies features:
+* 展示城市中飲料行業激烈競爭的地圖，使用區域、建築與水體圖徵：
 
-  <img alt="Beverage industry map." src="./src/Example-3.png" width=600 />
+  <img alt="飲料產業地圖。" src="./src/Example-3.png" width=600 />
 
-* This is an example showing that you can use Building, Network, and Zoning features to assist your georeferencing process:
+* 你也可以使用建築、網路、分區等圖徵輔助空間對位：
 
-  <img alt="Application in georeferencing." src="./src/Example-4.png" width=600 />
+  <img alt="空間對位的應用。" src="./src/Example-4.png" width=600 />
 
 ## 回饋與聯繫
 
-You can reach me at:
+你可以透過下列途徑提供回饋及聯繫我：
 
 * 🌐 [Paradox Forum](https://forum.paradoxplaza.com/forum/threads/carto.1699089/)
-* 🛜 [Cities: Skylines Modding](https://discord.gg/HTav7ARPs2) - *English ONLY*
-* 🛜 [Cities: Skylines Taiwan Assets](https://discord.gg/Gz4K66jT64) - *Chinese preferred*
+* 🛜 [Cities: Skylines Modding](https://discord.gg/HTav7ARPs2) – *僅英文*
+* 🛜 [Cities: Skylines Taiwan Assets](https://discord.gg/Gz4K66jT64) – *偏好中文*
 * 📧 [4alpelna4lve@gmail.com](mailto:4alpelna4lve@gmail.com)
 
- Use GitHub’s [issues](https://github.com/taipei-native/Carto/issues) or [discussions](https://github.com/taipei-native/Carto/discussions) to start a more in-depth discussion or report complicated bugs, as it isn’t easy to track them between threads.
+ 請使用 GitHub 的[問題](https://github.com/taipei-native/Carto/issues)或[討論區](https://github.com/taipei-native/Carto/discussions)回報複雜的錯誤或開啟深度討論；討論串並不適合追蹤這些內容。
 
 ## 參見
 
-* [[Carto/GIS tutorial|Tutorial]]
-* [[Changelog|Changelog]]
-* [[Attribute value List|Values]]
+* [[Carto／QGIS 教學|Tutorial-zh]]
+* [[更新紀錄|Changelog-zh]]
+* [[屬性數值列表|Values-zh]]
