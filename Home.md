@@ -1,8 +1,8 @@
 <p align="center">
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./src/Banner-Dark.png">
-        <source media="(prefers-color-scheme: light)" srcset="./src/Banner-Bright.png">
-        <img alt="Carto Logo" src="./src/Banner-Bright.png" width=300>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github.com/taipei-native/Carto/wiki/src/Banner-Dark.png">
+        <source media="(prefers-color-scheme: light)" srcset="https://github.com/taipei-native/Carto/wiki/src/Banner-Bright.png">
+        <img alt="Carto Logo" src="https://github.com/taipei-native/Carto/wiki/src/Banner-Bright.png" width=300>
     </picture>
     <br />
     [[中文|Home-zh]]
