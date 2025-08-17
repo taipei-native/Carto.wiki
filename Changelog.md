@@ -1,6 +1,14 @@
 > View this page in other language: \
 > [[中文|Changelog-zh]]
 
+## 1.0.2
+
+* Fixed `ArgumentNullException` when exporting files from saves where the city or map name is null. [[\#3](https://github.com/taipei-native/Carto/issues/3) · Reported by [zkywalker230061](https://github.com/zkywalker230061)]
+
+## 1.0.1
+
+* Re-added the missing screenshots.
+
 ## 1.0
 
 ### Major Additions

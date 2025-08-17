@@ -32,7 +32,7 @@ This manual is organized into chapters covering each part of Carto’s workflow.
 ---
 
 > [!TIP]
-> This manual applies to version **1.0**. \
+> This manual applies to version **1.0.2**. \
 > *Looking for older versions? See: [0.2](https://github.com/taipei-native/Carto/wiki/Home/595dbe898804208c411b969809ad12729d1df5d9) · [0.3](https://github.com/taipei-native/Carto/wiki/Home/3274fae4b2cb3832ada269b2116b2d59fd05cc86)*
 
 ## News

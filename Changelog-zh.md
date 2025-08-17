@@ -1,6 +1,14 @@
 > 以其他語言檢視本頁： \
 > [[English|Changelog]]
 
+## 1.0.2
+
+* 修正當城市或地圖名稱為空值時，輸出時會發生 `ArgumentNullException` 的錯誤。［[\#3](https://github.com/taipei-native/Carto/issues/3) · 由 [zkywalker230061](https://github.com/zkywalker230061) 回報］
+
+## 1.0.1
+
+* 重新添加遺失的螢幕截圖。
+
 ## 1.0
 
 ### 新增內容
