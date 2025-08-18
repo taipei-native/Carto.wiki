@@ -117,9 +117,9 @@ To apply style presets on the layers, please right click on the layer name in th
 > *Steps to open Database Styles Manager window.*<a id="Figure17"></a>
 > ![Steps to open Database Styles Manager window](src/Tutorial-QGIS-ApplyStyle-en.png)
 
-I’m using the Street style in this tutorial, but the steps are similar for other style presets. Click on the button with three dots (ellipsis), and then navigate to the Styles folder in Carto’s ModsData folder. Since the layer I clicked was POI, I will go to the folder with the name of my desirable style, which is `Street` in this case, and then choose the file `Street-POI-Location (Latin).qml`. Finally, you can click the “Open”, “Load Style” & “OK” buttons in order. The naming of style preset files generally follow the rule of `<StyleName>-<Feature>-<SpatialFieldName>.qml`; the table below shows the corresponding style preset files of each layer:
+I’m using the Street style in this tutorial, but the steps are similar for other style presets. Click on the button with three dots (ellipsis), and then navigate to the Styles folder in Carto’s ModsData folder. Since the layer I clicked was POI, I will go to the folder with the name of my desirable style, which is `Street` in this case, and then choose the file `Street-POI-Location (Latin).qml`. Finally, you can click the “Open”, “Load Style” & “OK” buttons in order. The naming of style preset files generally follow the rule of `<StyleName>-<Feature>-<GeometryName>.qml`; the table below shows the corresponding style preset files of each layer:
 
-> **Table 1** <br />
+> **Table 1** \
 > *The style presets for each feature type.*<a id="Table1"></a>
 > | Feature Type | Corresponding File Name                  | Style with Script Suffixes | Notes |
 > | :----------: | ---------------------------------------- | :------------------------: | ----- |
@@ -136,11 +136,11 @@ I’m using the Street style in this tutorial, but the steps are similar for oth
 >
 > *For a complete list of available presets, please visit [the dedicated repository](https://github.com/taipei-native/Carto-Styles).*
 >
-> *Notes*:<br />
-> (1) The labels for roads.<br />
-> (2) The direction arrows for roads.<br />
-> (3) Suffix `(By Color)` - use Color attribute’s value; `(By Transport)` - use Transport attribute’s value.
-> (4) Topo only: `-Contours` - the contours; `-Hillshade` - the hill shades.<br />
+> *Notes*: \
+> (1) The labels for roads. \
+> (2) The direction arrows for roads. \
+> (3) Suffix `(By Color)` - use Color attribute’s value; `(By Transport)` - use Transport attribute’s value. \
+> (4) Topo only: `-Contours` - the contours; `-Hillshade` - the hill shades. \
 > (5) Suffix `(By Color)` - use Color attribute’s value; `(By Zoning)` - use Zoning attribute’s value.
 
 Repeat the instructions described above for every layers, and you should get something similar to the image below. Don’t forget to save your project!
