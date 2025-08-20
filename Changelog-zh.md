@@ -1,6 +1,10 @@
 > 以其他語言檢視本頁： \
 > [[English|Changelog]]
 
+## 1.0.3
+
+* 修正輸出主建築未連接至任何道路的整合運輸站點時，會發生缺少翻譯條目的錯誤。［由 [HZSS](https://forum.paradoxplaza.com/forum/members/hzss.1841769/) 回報］
+
 ## 1.0.2
 
 * 修正當城市或地圖名稱為空值時，輸出時會發生 `ArgumentNullException` 的錯誤。［[\#3](https://github.com/taipei-native/Carto/issues/3) · 由 [zkywalker230061](https://github.com/zkywalker230061) 回報］

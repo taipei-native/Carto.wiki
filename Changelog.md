@@ -1,6 +1,10 @@
 > View this page in other language: \
 > [[中文|Changelog-zh]]
 
+## 1.0.3
+
+* Fixed the missing localization entry error when exporting integrated transport stops whose main buildings were not connected to any roads. [Reported by [HZSS](https://forum.paradoxplaza.com/forum/members/hzss.1841769/)]
+
 ## 1.0.2
 
 * Fixed `ArgumentNullException` when exporting files from saves where the city or map name is null. [[\#3](https://github.com/taipei-native/Carto/issues/3) · Reported by [zkywalker230061](https://github.com/zkywalker230061)]
