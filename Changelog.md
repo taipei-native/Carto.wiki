@@ -1,6 +1,10 @@
 > View this page in other language: \
 > [[中文|Changelog-zh]]
 
+## 1.0.4
+
+* Fixed the missing elevation values even when the “Output Elevation” option is selected. [Reported by Hamid Jalili]
+
 ## 1.0.3
 
 * Fixed the missing localization entry error when exporting integrated transport stops whose main buildings were not connected to any roads. [Reported by [HZSS](https://forum.paradoxplaza.com/forum/members/hzss.1841769/)]
