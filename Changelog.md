@@ -1,6 +1,12 @@
 > View this page in other language: \
 > [[中文|Changelog-zh]]
 
+## 1.0.5
+
+* Fixed several compatibility issues with game version 1.3.6f1.
+* Added support for exporting ferry routes and stops. \
+  *This hotfix primarily addresses settings loading issues; full B&P asset support will be introduced in a future update.*
+
 ## 1.0.4
 
 * Fixed the missing elevation values even when the “Output Elevation” option is selected. [Reported by Hamid Jalili]

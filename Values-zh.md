@@ -130,6 +130,7 @@
 | BuildingCargoAirplane | 0.3+ | 運輸 | 含有貨運飛機停機坪的建築 |
 | BuildingCargoShip | 0.3+ | 運輸 | 含有貨運船碼頭的建築 |
 | BuildingCargoTrain | 0.3+ | 運輸 | 含有貨運火車月臺的建築 |
+| BuildingFerry | 1.0.5+ | 運輸 | 含有渡輪碼頭的建築 |
 | BuildingHelicopter | 0.3+ | 運輸 | 含有客運直升機停機坪的建築 *（預留）* |
 | BuildingPassengerAirlane | 0.3+ | 運輸 | 含有客運飛機停機坪的建築 |
 | BuildingPassengerShip | 0.3+ | 運輸 | 含有客運船碼頭的建築 |
@@ -138,6 +139,7 @@
 | BuildingTaxi | 0.3+ | 運輸 | 含有計程車招呼站的建築 |
 | BuildingTram | 0.3+ | 運輸 | 含有電車站的建築 |
 | DepotBus | 0.3+ | 運輸 | 公車車庫 |
+| DepotFerry | 1.0.5+ | 運輸 | 渡輪總站 |
 | DepotSubway | 0.3+ | 運輸 | 地鐵機廠 |
 | DepotTaxi | 0.3+ | 運輸 | 計程車車庫 |
 | DepotTrain | 0.3+ | 運輸 | 火車機廠 |
@@ -149,6 +151,7 @@
 | StopCargoAirplane | 0.3+ | 運輸 | 貨運飛機站點標記 |
 | StopCargoShip | 0.3+ | 運輸 | 貨運船站點標記  |
 | StopCargoTrain | 0.3+ | 運輸 | 貨運火車站點標記 |
+| StopFerry | 1.0.5+ | 運輸 | 渡輪站點標記 |
 | StopHelicopter | 0.3+ | 運輸 | 客運直升機站點標記 *（預留）* |
 | StopPassengerAirplane | 0.3+ | 運輸 | 客運飛機站點標記 |
 | StopPassengerShip | 0.3+ | 運輸 | 客運船站點標記 |
@@ -215,6 +218,7 @@
 | 數值  | 版本     | 註記 |
 | ----- | ------- | ---- |
 | Bus   |    1.0+ |      |
+| Ferry |  1.0.5+ |      |
 | Ship  |    1.0+ |      |
 | Subway |   1.0+ |      |
 | Train |    1.0+ |      |

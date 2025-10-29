@@ -130,6 +130,7 @@ See the sections below for feature-specific lists.
 | BuildingCargoAirplane | 0.3+ | Transport | The building that provides the apron for cargo airplanes. |
 | BuildingCargoShip | 0.3+ | Transport | The building that provides the wharf for cargo ships. |
 | BuildingCargoTrain | 0.3+ | Transport | The building that provides the platform for cargo trains. |
+| BuildingFerry | 1.0.5+ | Transport | The building that provides the pier for ferries. |
 | BuildingHelicopter | 0.3+ | Transport | The building that provides helipad for passenger helicopters *(Reserved)*. |
 | BuildingPassengerAirlane | 0.3+ | Transport | The building that provides the apron for passenger airplanes. |
 | BuildingPassengerShip | 0.3+ | Transport | The building that provides the wharf for passenger ships. |
@@ -138,6 +139,7 @@ See the sections below for feature-specific lists.
 | BuildingTaxi | 0.3+ | Transport | The building that provides taxi stands. |
 | BuildingTram | 0.3+ | Transport | The building that provides tram stops. |
 | DepotBus | 0.3+ | Transport | The bus depot. |
+| DepotFerry | 1.0.5+ | Transport | The ferry depot. |
 | DepotSubway | 0.3+ | Transport | The subway yard. |
 | DepotTaxi | 0.3+ | Transport | The taxi depot. |
 | DepotTrain | 0.3+ | Transport | The rail yard. |
@@ -149,6 +151,7 @@ See the sections below for feature-specific lists.
 | StopCargoAirplane | 0.3+ | Transport | The cargo airplane stop’s marker. |
 | StopCargoShip | 0.3+ | Transport | The cargo ship stop’s marker. |
 | StopCargoTrain | 0.3+ | Transport | The cargo train stop’s marker. |
+| StopFerry | 1.0.5+ | Transport | The ferry stop’s marker. |
 | StopHelicopter | 0.3+ | Transport | The passenger helicopter stop’s marker *(Reserved)*. |
 | StopPassengerAirplane | 0.3+ | Transport | The passenger airplane stop’s marker. |
 | StopPassengerShip | 0.3+ | Transport | The passenger ship stop’s marker. |
@@ -215,6 +218,7 @@ These are **removed** Object attribute values:
 | Value | Version | Note |
 | ----- | ------- | ---- |
 | Bus   |    1.0+ |      |
+| Ferry |  1.0.5+ |      |
 | Ship  |    1.0+ |      |
 | Subway |   1.0+ |      |
 | Train |    1.0+ |      |
