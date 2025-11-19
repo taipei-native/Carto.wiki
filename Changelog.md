@@ -1,6 +1,12 @@
 > View this page in other language: \
 > [[中文|Changelog-zh]]
 
+## 1.0.6
+
+* Fixed several compatibility issues with game version 1.4.2f1.
+* Added support for exporting bicycle paths and related facilities.
+* Updated QGIS style presets to version 1.0.6.1.
+
 ## 1.0.5
 
 * Fixed several compatibility issues with game version 1.3.6f1.

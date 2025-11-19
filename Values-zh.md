@@ -52,6 +52,7 @@
 
 | 數值  | 版本     | 註記 |
 | ----- | ------- | ---- |
+| Bicycle | 1.0.6+ | 有自行車專用道的道路。|
 | Bus   | 1.0+    | 有公車專用道的道路。 |
 | Highway | 0.1+  |      |
 | Large | 0.1+    | 大型道路，由[道路分類](https://github.com/taipei-native/Carto/wiki/Home#road-classification)設定控制。 |
@@ -126,6 +127,8 @@
 | Post  | 0.3+ | 公共 | |
 | Prison | 0.3+ | 公共 | |
 | Research | 0.3+ | 公共 | |
+| BicycleStand | 1.0.6+ | 運輸 | 自行車架標記 |
+| BuildingBicycle | 1.0.6+ | 運輸 | 含有自行車停車場的建築 |
 | BuildingBus | 0.3+ | 運輸 | 含有公車站的建築 |
 | BuildingCargoAirplane | 0.3+ | 運輸 | 含有貨運飛機停機坪的建築 |
 | BuildingCargoShip | 0.3+ | 運輸 | 含有貨運船碼頭的建築 |

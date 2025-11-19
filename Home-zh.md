@@ -32,7 +32,7 @@
 ---
 
 > [!TIP]
-> 這篇手冊適用於版本 **1.0.5**。 \
+> 這篇手冊適用於版本 **1.0.6**。 \
 > 過時版本： *[0.2](https://github.com/taipei-native/Carto/wiki/Home/595dbe898804208c411b969809ad12729d1df5d9) · [0.3](https://github.com/taipei-native/Carto/wiki/Home/3274fae4b2cb3832ada269b2116b2d59fd05cc86)*
 
 ## 新聞
@@ -123,7 +123,7 @@
 | ------------ | --------- | -------- | ------- |
 | 區域         | 向量    | <ul> <li>行政區</li> <li>地圖區塊</li> </ul> | <img alt="區域" src="./src/Features-Area.png" width=200 /> |
 | 建築     | 向量    | <ul> <li>建築物</li> <li>垃圾掩埋場</li> <li>特化工業區</li> </ul> | <img alt="建築" src="./src/Features-Building.png" width=200 /> |
-| 網路      | 向量    | <ul> <li>人行道</li> <li>道路</li> <li>跑道與滑行道</li> <li>航道</li> <li>軌道</li> </ul> | <img alt="網路" src="./src/Features-Network.png" width=200 /> |
+| 網路      | 向量    | <ul> <li>人行道與自行車道</li> <li>道路</li> <li>跑道與滑行道</li> <li>航道</li> <li>軌道</li> </ul> | <img alt="網路" src="./src/Features-Network.png" width=200 /> |
 | 興趣點 | 向量 | <ul> <li>私人設施興趣點</li> <li>公共設施興趣點</li> <li>交通運輸興趣點</li> <li>公用事業興趣點</li> </ul> | <img alt="興趣點" src="./src/Features-POI.png" width=200 /> |
 | 路線 | 向量 | <ul> <li>貨運路線</li> <li>客運路線</li> </ul> | <img alt="路線" src="./src/Features-Route.png" width=200 /> |
 | 分區       | 向量    | <ul> <li>分區單元</li> </ul> | <img alt="分區" src="./src/Features-Zoning.png" width=200 /> |

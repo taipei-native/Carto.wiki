@@ -52,6 +52,7 @@ See the sections below for feature-specific lists.
 
 | Value | Version | Note |
 | ----- | ------- | ---- |
+| Bicycle | 1.0.6+ | The roads with bicycle lanes. |
 | Bus   | 1.0+    | The roads with bus lanes. |
 | Highway | 0.1+  |      |
 | Large | 0.1+    | Large roads. *Defined by the [Road Classification](https://github.com/taipei-native/Carto/wiki/Home#road-classification) option.* |
@@ -126,6 +127,8 @@ See the sections below for feature-specific lists.
 | Post  | 0.3+ | Public | |
 | Prison | 0.3+ | Public | |
 | Research | 0.3+ | Public | |
+| BicycleStand | 1.0.6+ | Transport | The bicycle stand marker. |
+| BuildingBicycle | 1.0.6+ | Transport | The building that provides bicycle parking. |
 | BuildingBus | 0.3+ | Transport | The building that provides bus stops. |
 | BuildingCargoAirplane | 0.3+ | Transport | The building that provides the apron for cargo airplanes. |
 | BuildingCargoShip | 0.3+ | Transport | The building that provides the wharf for cargo ships. |
