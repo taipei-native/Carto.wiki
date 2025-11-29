@@ -1,6 +1,12 @@
 > View this page in other language: \
 > [[中文|Changelog-zh]]
 
+## 1.0.7
+
+* Added support for exporting network speed-limit settings from the [Road Speed Adjuster](https://mods.paradoxplaza.com/mods/125866/Windows) mod by DanielVNZ.
+* Improved handling of missing asset-pack data in customized zones. [Reported by [Excellent Guy](https://forum.paradoxplaza.com/forum/members/excellent-guy.1563249/) and atlas_north]
+* Fixed void geometry appearing at intersections when using bike-only roads created with Road Builder.
+
 ## 1.0.6
 
 * Fixed several compatibility issues with game version 1.4.2f1.
