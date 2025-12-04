@@ -1,11 +1,19 @@
 > View this page in other language: \
 > [[中文|Changelog-zh]]
 
+## 1.0.8
+
+* Rebuilt the mod for game version 1.5.2f1.
+
 ## 1.0.7
 
 * Added support for exporting network speed-limit settings from the [Road Speed Adjuster](https://mods.paradoxplaza.com/mods/125866/Windows) mod by DanielVNZ.
 * Improved handling of missing asset-pack data in customized zones. [Reported by [Excellent Guy](https://forum.paradoxplaza.com/forum/members/excellent-guy.1563249/) and atlas_north]
 * Fixed void geometry appearing at intersections when using bike-only roads created with Road Builder.
+
+### 1.0.7.1
+
+* Fixed the native container not being disposed of correctly.
 
 ## 1.0.6
 

@@ -1,11 +1,19 @@
 > 以其他語言檢視本頁： \
 > [[English|Changelog]]
 
+## 1.0.8
+
+* 重新編譯模組以確保與遊戲版本 1.5.2f1 相容。
+
 ## 1.0.7
 
 * 新增對 [Road Speed Adjuster](https://mods.paradoxplaza.com/mods/125866/Windows) 模組的支援。
 * 改進自製分區缺少資產包資訊的錯誤處理。［由 [Excellent Guy](https://forum.paradoxplaza.com/forum/members/excellent-guy.1563249/) 和 atlas_north 回報］
 * 修正使用 Road Builder 製作的自行車道路時，與其連接的路口內部未正確描繪的問題。
+
+### 1.0.7.1
+
+* 修正原生容器未拋棄的問題。
 
 ## 1.0.6
 
