@@ -1,6 +1,10 @@
 > View this page in other language: \
 > [[中文|Changelog-zh]]
 
+## 1.0.10
+
+* Added French translations. [Credit: [Morgan · Toverux](https://mods.paradoxplaza.com/authors/toverux) and [Wateir](https://crowdin.com/profile/wateir)]
+
 ## 1.0.9
 
 * Fixed QGIS style presets were not being extracted. Since the game’s built-in unzip utility stopped working after version 1.5.2f1, Carto now handles the extraction process internally. [Reported by [suzur](https://forum.paradoxplaza.com/forum/members/suzur.1933472/) and [FindRainNYs](https://forum.paradoxplaza.com/forum/members/findrainnys.1843117/)]

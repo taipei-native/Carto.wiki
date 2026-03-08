@@ -1,6 +1,10 @@
 > 以其他語言檢視本頁： \
 > [[English|Changelog]]
 
+## 1.0.10
+
+* 添加法文翻譯。［由 [Morgan · Toverux](https://mods.paradoxplaza.com/authors/toverux) 和 [Wateir](https://crowdin.com/profile/wateir) 提供］
+
 ## 1.0.9
 
 * 修正 QGIS 預製樣式表未解壓縮至資料夾的問題。由於遊戲解壓縮檔案的程式於 1.5.2f1 版本後失效，Carto 改為自行管理解壓縮流程。［由 [suzur](https://forum.paradoxplaza.com/forum/members/suzur.1933472/) 和 [FindRainNYs](https://forum.paradoxplaza.com/forum/members/findrainnys.1843117/) 回報］
