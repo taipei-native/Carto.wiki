@@ -1,6 +1,11 @@
 > 以其他語言檢視本頁： \
 > [[English|Changelog]]
 
+## 1.0.11
+
+* 添加荷蘭文翻譯。［由 [GeraspteGatenKaas](https://crowdin.com/profile/gerasptegatenkaas) 提供］
+* 新增輸出資料夾位置的選項，可在開啟進階模式時的一般分頁找到該設定。［由 [jeruziv](https://forum.paradoxplaza.com/forum/members/jeruziv.1948474/) 建議］
+
 ## 1.0.10
 
 * 添加法文翻譯。［由 [Morgan · Toverux](https://mods.paradoxplaza.com/authors/toverux) 和 [Wateir](https://crowdin.com/profile/wateir) 提供］

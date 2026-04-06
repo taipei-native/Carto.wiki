@@ -32,7 +32,7 @@ This manual is organized into chapters covering each part of Carto’s workflow.
 ---
 
 > [!TIP]
-> This manual applies to version **1.0.10**. \
+> This manual applies to version **1.0.11**. \
 > *Looking for older versions? See: [0.2](https://github.com/taipei-native/Carto/wiki/Home/595dbe898804208c411b969809ad12729d1df5d9) · [0.3](https://github.com/taipei-native/Carto/wiki/Home/3274fae4b2cb3832ada269b2116b2d59fd05cc86)*
 
 ## News
@@ -112,6 +112,10 @@ You can use *tokens* in the **Custom Name** field to include specific informatio
 >
 > * Tokens are case-sensitive.
 > * If multiple files are exported using the same custom name, only the last one will be saved — earlier files will be **overwritten**.
+
+### Export directory
+
+Click the **Show Advanced** button in the top-right corner to show the **Export Directory** settings.
 
 ## Set export features
 
@@ -494,7 +498,7 @@ These options only appear when the respective mods are detected.
 
 ## Export files
 
-Click **Export Files** on the General tab to export in-game objects and data. Once the export finishes, click **Open Export Directory** to access the output folder (`C:\Users\<UserName>\AppData\LocalLow\Colossal Order\Cities Skylines II\ModsData\Carto`). Since Carto can only collect the relevant data after a save is loaded or an editor is launched, *Export Files remains disabled until the condition is met.*
+Click **Export Files** on the General tab to export in-game objects and data. Once the export finishes, click **Open Export Directory** to access the output folder (default to `C:\Users\<UserName>\AppData\LocalLow\Colossal Order\Cities Skylines II\ModsData\Carto`, or [define your own](#export-directory)). Since Carto can only collect the relevant data after a save is loaded or an editor is launched, *Export Files remains disabled until the condition is met.*
 
 You can reset all settings by clicking **Reset Settings**. To prevent accidental clicks, a confirmation dialog displays.
 

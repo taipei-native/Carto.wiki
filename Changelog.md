@@ -1,6 +1,11 @@
 > View this page in other language: \
 > [[中文|Changelog-zh]]
 
+## 1.0.11
+
+* Added Dutch translations. [Credit: [GeraspteGatenKaas](https://crowdin.com/profile/gerasptegatenkaas)]
+* Added an option to select export directory, which is available in the General Tab with the advanced mode on. [Suggested by [jeruziv](https://forum.paradoxplaza.com/forum/members/jeruziv.1948474/)]
+
 ## 1.0.10
 
 * Added French translations. [Credit: [Morgan · Toverux](https://mods.paradoxplaza.com/authors/toverux) and [Wateir](https://crowdin.com/profile/wateir)]

@@ -32,7 +32,7 @@
 ---
 
 > [!TIP]
-> 這篇手冊適用於版本 **1.0.10**。 \
+> 這篇手冊適用於版本 **1.0.11**。 \
 > 過時版本： *[0.2](https://github.com/taipei-native/Carto/wiki/Home/595dbe898804208c411b969809ad12729d1df5d9) · [0.3](https://github.com/taipei-native/Carto/wiki/Home/3274fae4b2cb3832ada269b2116b2d59fd05cc86)*
 
 ## 新聞
@@ -110,6 +110,10 @@
 >
 > * 代碼區分大小寫。
 > * 若多個檔案以相同的自訂名稱輸出，僅有最後一個檔案會被保存，其餘將被覆寫。
+
+### 輸出位置
+
+點擊畫面右上角的「**顯示進階**」按鈕後，分頁最上方將出現更改輸出目錄的選項（**輸出位置**）。
 
 ## 圖徵設定
 
@@ -490,7 +494,7 @@ PROJCS["Hong Kong 1980 Grid System",
 
 ## 輸出檔案
 
-點擊一般分頁中的「**輸出檔案**」按鈕即可輸出檔案。輸出完成後，點擊「**檢視輸出位置**」按鈕即可開啟輸出的資料夾（預設為 `C:\Users\<UserName>\AppData\LocalLow\Colossal Order\Cities Skylines II\ModsData\Carto`）。由於 Carto 僅能在存檔或編輯器載入後收集必要的資訊，因此「輸出檔案」按鈕在載入前無法選取。
+點擊一般分頁中的「**輸出檔案**」按鈕即可輸出檔案。輸出完成後，點擊「**檢視輸出位置**」按鈕即可開啟輸出的資料夾（預設為 `C:\Users\<UserName>\AppData\LocalLow\Colossal Order\Cities Skylines II\ModsData\Carto`，[你也可以更改成其他位置](#輸出位置)）。由於 Carto 僅能在存檔或編輯器載入後收集必要的資訊，因此「輸出檔案」按鈕在載入前無法選取。
 
 點擊「**重置設定**」按鈕可重置所有設定。為防止誤觸，點擊後將會出現一個確認視窗。
 
