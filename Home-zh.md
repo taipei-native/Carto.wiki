@@ -32,7 +32,7 @@
 ---
 
 > [!TIP]
-> 這篇手冊適用於版本 **1.0.11**。 \
+> 這篇手冊適用於版本 **1.0.12**。 \
 > 過時版本： *[0.2](https://github.com/taipei-native/Carto/wiki/Home/595dbe898804208c411b969809ad12729d1df5d9) · [0.3](https://github.com/taipei-native/Carto/wiki/Home/3274fae4b2cb3832ada269b2116b2d59fd05cc86)*
 
 ## 新聞
