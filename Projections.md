@@ -1,0 +1,655 @@
+This page serves as an appendix of common projection coordinate systems *used in surveying and topographic mapping* across selected different regions of the world, with the example to set up them in Carto. Feel free to contact me if you believe any information is missing or outdated.
+
+On this page:
+
+* Eastern Asia
+  * [China](#china)
+  * [Hong Kong](#hong-kong)
+  * [Japan](#japan)
+  * [Korea, Republic of](#korea-republic-of)
+  * [Taiwan](#taiwan)
+* South-eastern Asia
+  * [Indonesia](#indonesia)
+  * [Malaysia](#malaysia)
+  * [Philippines](#philippines)
+  * [Singapore](#singapore)
+  * [Thailand](#thailand)
+  * [Vietnam](#vietnam)
+* Southern Asia
+  * Afghanistan
+  * Bangladesh
+  * India
+  * Pakistan
+  * Sri Lanka
+* Western Asia
+  * Iran
+  * Iraq
+  * Israel
+  * Saudi Arabia
+  * Turkey
+  * United Arab Emirates
+* Central Asia
+  * Kazakhstan
+  * Kyrgyzstan
+  * Tajikistan
+  * Turkmenistan
+  * Uzbekistan
+* Northern Europe
+  * Denmark
+  * Finland
+  * Iceland
+  * Norway
+  * Sweden
+* Western Europe
+  * Belgium
+  * France
+  * Ireland
+  * Netherlands
+  * United Kingdom
+* Central Europe
+  * Austria
+  * Czechia
+  * Germany
+  * Hungary
+  * Poland
+  * Switzerland
+* Southern Europe
+  * Greece
+  * Italy
+  * Portugal
+  * Spain
+* South-eastern Europe
+  * Bosnia and Herzegovina
+  * Bulgaria
+  * Croatia
+  * Romania
+  * Serbia
+* Eastern Europe
+  * Estonia
+  * Latvia
+  * Lithuania
+  * Russia
+  * Ukraine
+* Northern Africa
+  * Algeria
+  * Egypt
+  * Lybia
+  * Morocco
+  * Sudan
+* Western Africa
+  * Ghana
+  * Ivory Coast
+  * Mali
+  * Niger
+  * Nigeria
+  * Senegal
+* Central Africa
+  * Angola
+  * Cameroon
+  * Chad
+  * Congo, Democratic Republic of
+  * Gabon
+* Eastern Africa
+  * Ethiopia
+  * Kenya
+  * Malawi
+  * Mozambique
+  * Tanzania
+  * Uganda
+* Southern Africa
+  * Botswana
+  * Namibia
+  * South Africa
+* Northen America
+  * Canada
+  * Mexico
+  * United States
+* Central America
+  * Costa Rica
+  * Cuba
+  * Dominican Republic
+  * El Salvador
+  * Guatemala
+  * Nicaragua
+* Southern America
+  * Argentina
+  * Brazil
+  * Chile
+  * Colombia
+  * Peru
+  * Venezuela
+* Oceania
+  * Australia
+  * Fiji
+  * New Zealand
+  * Papua New Guinea
+  * Solomon Islands
+
+## East Asia
+
+### China
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://www.casm.ac.cn/">中国测绘科学研究院</a><br/>
+      <em>Chinese Academy of Surveying and Mapping</em>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:1043</strong> &nbsp; China 2000
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:1024</strong> &nbsp; CGCS2000
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      Gauss-Kruger<br/><em>(Transverse Mercator)</em>
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:4527** &nbsp; CGCS2000 / 3-degree Gauss-Kruger zone 39
+
+*China - onshore between 115°30'E and 118°30'E.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | Transverse Mercator |
+| Reference Ellipsoid | GRS 1980 [EPSG:7019] |
+| Origin Longitude | 117 |
+| Origin Latitude | 0 |
+| False Easting | 39500000 |
+| False Northing | 0 |
+| Scale Factors | 1 |
+| Transform Parameters | 0 0 0 0 0 0 0 |
+
+---
+
+### Hong Kong
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://www.geodetic.gov.hk/">地政總署測繪處大地測量組</a><br/>
+      <em>Geodetic Survey Section, Survey and Mapping Office, Lands Department</em>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:6611</strong> &nbsp; Hong Kong 1980
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7022</strong> &nbsp; International 1924
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      Transverse Mercator
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:2326** &nbsp; Hong Kong 1980 Grid System
+
+*Hong Kong - onshore and offshore.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | Transverse Mercator |
+| Reference Ellipsoid | International 1924 [EPSG:7022] |
+| Origin Longitude | 114.178555555556 |
+| Origin Latitude | 22.3121333333333 |
+| False Easting | 836694.05 |
+| False Northing | 819069.8 |
+| Scale Factors | 1 |
+| Transform Parameters | -162.619 -276.959 -161.764 0.067753 -2.243648 -1.158828 -1.094246 |
+
+---
+
+### Japan
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://www.gsi.go.jp/">国土地理院</a><br/>
+      <em>Geospatial Information Authority of Japan</em>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:1128</strong> &nbsp; Japanese Geodetic Datum 2011
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7019</strong> &nbsp; GRS 1980
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      Transverse Mercator
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:6677** &nbsp; JGD2011 / Japan Plane Rectangular CS IX
+
+*Japan - onshore - Honshu - Tokyo-to. (Excludes offshore island areas of Tokyo-to covered by Japan Plane Rectangular Coordinate System zones XIV, XVIII and XIX).*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | Transverse Mercator |
+| Reference Ellipsoid | GRS 1980 [EPSG:7019] |
+| Origin Longitude | 139.833333333333 |
+| Origin Latitude | 36 |
+| False Easting | 0 |
+| False Northing | 0 |
+| Scale Factors | 0.9999 |
+| Transform Parameters | 0 0 0 0 0 0 0 |
+
+---
+
+### Korea, Republic of
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://www.ngii.go.kr/">국토지리정보원</a><br/>
+      <em>National Geographic Information Institute</em>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:6737</strong> &nbsp; Korean Geodetic Datum 2002
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7019</strong> &nbsp; GRS 1980
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      Transverse Mercator
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:5186** &nbsp; KGD2002 / Central Belt 2010
+
+*Republic of Korea (South Korea) - onshore between 126°E and 128°E.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | Transverse Mercator |
+| Reference Ellipsoid | GRS 1980 [EPSG:7019] |
+| Origin Longitude | 127 |
+| Origin Latitude | 38 |
+| False Easting | 200000 |
+| False Northing | 600000 |
+| Scale Factors | 1 |
+| Transform Parameters | 0 0 0 0 0 0 0 |
+
+---
+
+### Taiwan
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://www.nlsc.gov.tw/">國土測繪中心</a><br/>
+      <em>National Land Surveying and Mapping Center</em>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:1026</strong> &nbsp; Taiwan Datum 1997
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7019</strong> &nbsp; GRS 1980
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      Transverse Mercator
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:3826** &nbsp; TWD97 / TM2 zone 121
+
+*Taiwan, Republic of China - between 120°E and 122°E, onshore and offshore - Taiwan Island.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | Transverse Mercator |
+| Reference Ellipsoid | GRS 1980 [EPSG:7019] |
+| Origin Longitude | 121 |
+| Origin Latitude | 0 |
+| False Easting | 250000 |
+| False Northing | 0 |
+| Scale Factors | 0.9999 |
+| Transform Parameters | 0 0 0 0 0 0 0 |
+
+## South East Asia
+
+### Indonesia
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://big.go.id/">Badan Informasi Geospasial</a><br/>
+      <em>Geospatial Information Agency</em>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:1293</strong> &nbsp; Sistem Referensi Geospasial Indonesia 2013
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7030</strong> &nbsp; WGS 84
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      Transverse Mercator
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:9488** &nbsp; SRGI2013 / UTM zone 48S
+
+*Indonesia - south of equator and between 102°E and 108°E - onshore and offshore.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | Transverse Mercator |
+| Reference Ellipsoid | WGS84 [EPSG:7030] |
+| Origin Longitude | 105 |
+| Origin Latitude | 0 |
+| False Easting | 500000 |
+| False Northing | 10000000 |
+| Scale Factors | 0.9996 |
+| Transform Parameters | 0 0 0 0 0 0 0 |
+
+---
+
+### Malaysia
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://www.jupem.gov.my/">Jabatan Ukur Dan Pemetaan Malaysia</a><br/>
+      <em>Department of Survey and Mapping Malaysia</em>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:6742</strong> &nbsp; Geodetic Datum of Malaysia 2000
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7019</strong> &nbsp; GRS 1980
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      Cassini
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:3380** &nbsp; GDM2000 / Selangor Grid
+
+*Malaysia - West Malaysia - Selangor.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | Transverse Mercator |
+| Reference Ellipsoid | GRS 1980 [EPSG:7019] |
+| Origin Longitude | 101.389107913889 |
+| Origin Latitude | 3.68464905 |
+| False Easting | -34836.161 |
+| False Northing | 56464.049 |
+| Scale Factors | 1 |
+| Transform Parameters | 0 0 0 0 0 0 0 |
+
+> [!WARNING]
+> Since Malaysia is using [Cassini projection](https://en.wikipedia.org/wiki/Cassini_projection) rather than Transverse Mercator projection, this approximation may fail in some cases.
+
+---
+
+### Philippines
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://www.namria.gov.ph/">National Mapping and Resource Information Authority</a>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:6683</strong> &nbsp; Philippine Reference System 1992
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7008</strong> &nbsp; Clarke 1866
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      Transverse Mercator
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:3123** &nbsp; PRS92 / Philippines zone 3
+
+*Philippines - approximately between 120°E and 122°E, onshore and offshore. Luzon (west of 122°E); Mindoro.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | Transverse Mercator |
+| Reference Ellipsoid | Clarke 1866 [EPSG:7008] |
+| Origin Longitude | 121 |
+| Origin Latitude | 0 |
+| False Easting | 500000 |
+| False Northing | 0 |
+| Scale Factors | 0.99995 |
+| Transform Parameters | 0 0 0 0 0 0 0 |
+
+---
+
+### Singapore
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://www.sla.gov.sg/">Singapore Land Authority</a>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:6757</strong> &nbsp; SVY21
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7030</strong> &nbsp; WGS 84
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      Transverse Mercator
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:3414** &nbsp; SVY21 / Singapore TM
+
+*Singapore - onshore and offshore.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | Transverse Mercator |
+| Reference Ellipsoid | WGS84 [EPSG:7030] |
+| Origin Longitude | 103.833333333333 |
+| Origin Latitude | 1.36666666666667 |
+| False Easting | 28001.642 |
+| False Northing | 38744.572 |
+| Scale Factors | 1 |
+| Transform Parameters | 0 0 0 0 0 0 0 |
+
+---
+
+### Thailand
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://www.rtsd.mi.th/">กรมแผนที่ทหาร</a><br/>
+      <em>Royal Thai Survey Department</em>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:4240</strong> &nbsp; Indian 1975
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7015</strong> &nbsp; Everest 1830 (1937 Adjustment)
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      Transverse Mercator
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:24047** &nbsp; Indian 1975 / UTM zone 47N
+
+*Thailand - onshore west of 102°E plus offshore Gulf of Thailand west of 102°E.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | Transverse Mercator |
+| Reference Ellipsoid | Everest 1830 (1937 Adjustment) [EPSG:7015] |
+| Origin Longitude | 99 |
+| Origin Latitude | 0 |
+| False Easting | 500000 |
+| False Northing | 0 |
+| Scale Factors | 0.9996 |
+| Transform Parameters | 293 836 318 0.5 1.6 -2.8 2.1 |
+
+---
+
+### Vietnam
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://dosmvn.mae.gov.vn/">Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam</a><br/>
+      <em>Department of Survey, Mapping and Geographic Information Vietnam</em>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:6756</strong> &nbsp; Vietnam 2000
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7030</strong> &nbsp; WGS 84
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      Transverse Mercator
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:5897** &nbsp; VN-2000 / TM-3 zone 482
+
+*Vietnam - between 103°30'E and 106°30'E, onshore.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | Transverse Mercator |
+| Reference Ellipsoid | WGS84 [EPSG:7030] |
+| Origin Longitude | 105 |
+| Origin Latitude | 0 |
+| False Easting | 500000 |
+| False Northing | 0 |
+| Scale Factors | 0.9999 |
+| Transform Parameters | -191.90441429 -39.30318279 -111.45032835 0.00928836 -0.01975479 0.00427372 0.252906278 |
