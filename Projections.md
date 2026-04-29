@@ -119,13 +119,13 @@ On this page:
   * Peru
   * Venezuela
 * Oceania
-  * Australia
-  * Fiji
-  * New Zealand
-  * Papua New Guinea
-  * Solomon Islands
+  * [Australia](#australia)
+  * [Fiji](#fiji)
+  * [New Zealand](#new-zealand)
+  * [Papua New Guinea](#papua-new-guinea)
+  * [Solomon Islands](#solomon-islands)
 
-## East Asia
+## Eastern Asia
 
 ### China
 
@@ -365,7 +365,7 @@ On this page:
 | Scale Factors | 0.9999 |
 | Transform Parameters | 0 0 0 0 0 0 0 |
 
-## South East Asia
+## South-eastern Asia
 
 ### Indonesia
 
@@ -653,3 +653,273 @@ On this page:
 | False Northing | 0 |
 | Scale Factors | 0.9999 |
 | Transform Parameters | -191.90441429 -39.30318279 -111.45032835 0.00928836 -0.01975479 0.00427372 0.252906278 |
+
+## Southern Asia
+
+## Western Asia
+
+## Central Asia
+
+## Northern Europe
+
+## Western Europe
+
+## Central Europe
+
+## Southern Europe
+
+## South-eastern Europe
+
+## Eastern Europe
+
+## Northern Africa
+
+## Western Africa
+
+## Central Africa
+
+## Eastern Africa
+
+## Southern Africa
+
+## Northern America
+
+## Central America
+
+## Southern America
+
+## Oceania
+
+### Australia
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://www.ga.gov.au/">Geoscience Australia</a>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:1168</strong> &nbsp; Geocentric Datum of Australia 2020
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7019</strong> &nbsp; GRS 1980
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      Transverse Mercator
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:7855** &nbsp; GDA2020 / MGA zone 55
+
+*Australia - onshore and offshore between 144°E and 150°E.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | Transverse Mercator |
+| Reference Ellipsoid | GRS 1980 [EPSG:7019] |
+| Origin Longitude | 147 |
+| Origin Latitude | 0 |
+| False Easting | 500000 |
+| False Northing | 10000000 |
+| Scale Factors | 0.9996 |
+| Transform Parameters | 0 0 0 0 0 0 0 |
+
+---
+
+### Fiji
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://www.lands.gov.fj/">Ministry of Lands & Mineral Resources</a>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:6720</strong> &nbsp; Fiji Geodetic Datum 1986
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7043</strong> &nbsp; WGS 72
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      Transverse Mercator
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:3460** &nbsp; Fiji 1986 / Fiji Map Grid
+
+*Fiji - onshore.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | Transverse Mercator |
+| Reference Ellipsoid | Custom |
+| Semi-major Axis | 6378135 |
+| Inverse Flattening | 298.26 |
+| Origin Longitude | 178.75 |
+| Origin Latitude | -17 |
+| False Easting | 2000000 |
+| False Northing | 4000000 |
+| Scale Factors | 0.99985 |
+| Transform Parameters | 0 0 4.5 0 0 0.554 0.2263 |
+
+---
+
+### New Zealand
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://www.ga.gov.au/">Toitū Te Whenua</a><br/>
+      <em>Land Information New Zealand</em>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:6167</strong> &nbsp; New Zealand Geodetic Datum 2000
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7019</strong> &nbsp; GRS 1980
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      Transverse Mercator
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:2193** &nbsp; NZGD2000 / New Zealand Transverse Mercator 2000
+
+*New Zealand - North Island, South Island, Stewart Island - onshore.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | Transverse Mercator |
+| Reference Ellipsoid | GRS 1980 [EPSG:7019] |
+| Origin Longitude | 173 |
+| Origin Latitude | 0 |
+| False Easting | 1600000 |
+| False Northing | 10000000 |
+| Scale Factors | 0.9996 |
+| Transform Parameters | 0 0 0 0 0 0 0 |
+
+---
+
+### Papua New Guinea
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://dlpp.gov.pg/services/office-of-the-surveyor-general/">Office of the Surveyor-General</a>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:1076</strong> &nbsp; Papua New Guinea Geodetic Datum 1994
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7019</strong> &nbsp; GRS 1980
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      Transverse Mercator
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:5551** &nbsp; PNG94 / PNGMG94 zone 55
+
+*Papua New Guinea - between 144°E and 150°E, onshore and offshore.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | Transverse Mercator |
+| Reference Ellipsoid | GRS 1980 [EPSG:7019] |
+| Origin Longitude | 147 |
+| Origin Latitude | 0 |
+| False Easting | 500000 |
+| False Northing | 10000000 |
+| Scale Factors | 0.9996 |
+| Transform Parameters | 0 0 0 0 0 0 0 |
+
+> [!WARNING]
+> Exact in 1994 but due to significant and variable tectonic activity in PNG, in 2011 PNG94 and WGS 84 differ generally by 2m but in areas of significant tectonic activity differences can exceed 9m. [A new datum (PNG2020) is under development to supersede PNG94.](https://www.youtube.com/watch?v=iZuQqRkCq5A)
+
+---
+
+### Solomon Islands
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://www.lands.gov.sb/">Ministry of Lands, Housing and Survey</a>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:6326</strong> &nbsp; World Geodetic System 1984 ensemble
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7030</strong> &nbsp; WGS 84
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      UTM
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:32757** &nbsp; WGS 84 / UTM zone 57S
+
+*Between 156°E and 162°E, southern hemisphere between 80°S and equator, onshore and offshore.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | UTM |
+| Hemisphere | South |
+| Zone | 57 |
