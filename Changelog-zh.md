@@ -1,6 +1,10 @@
 > 以其他語言檢視本頁： \
 > [[English|Changelog]]
 
+## 1.0.13
+
+* 重新編譯模組以確保與遊戲版本 1.5.7f1 相容。
+
 ## 1.0.12
 
 * 修正裝飾性建築及子建築未放置於路旁時，其行政區皆會被標記為「非建制地區」的問題。［由 [GasolinemoonKK](https://forum.paradoxplaza.com/forum/members/gasolinemoonkk.1953696/) 回報］

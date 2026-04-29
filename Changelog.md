@@ -1,6 +1,10 @@
 > View this page in other language: \
 > [[中文|Changelog-zh]]
 
+## 1.0.13
+
+* Rebuilt the mod for game version 1.5.7f1.
+
 ## 1.0.12
 
 * Fixed the district data of decorative and sub buildings is marked as unincorporated area when they are not placed along a road. [Reported by [GasolinemoonKK](https://forum.paradoxplaza.com/forum/members/gasolinemoonkk.1953696/)]
