@@ -509,7 +509,7 @@ On this page:
 | False Easting | 500000 |
 | False Northing | 0 |
 | Scale Factors | 0.99995 |
-| Transform Parameters | 0 0 0 0 0 0 0 |
+| Transform Parameters | -127.62 -67.24 -47.04 -3.068 4.903 1.578 -1.06 |
 
 ---
 
