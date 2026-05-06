@@ -16,11 +16,11 @@ On this page:
   * [Thailand](#thailand)
   * [Vietnam](#vietnam)
 * Southern Asia
-  * Afghanistan
-  * Bangladesh
-  * India
-  * Pakistan
-  * Sri Lanka
+  * [Afghanistan](#afghanistan)
+  * [Bangladesh](#bangladesh)
+  * [India](#india)
+  * [Pakistan](#pakistan)
+  * [Sri Lanka](#sri-lanka)
 * Western Asia
   * Iran
   * Iraq
@@ -181,8 +181,8 @@ On this page:
   <tr>
     <td>Authority</td>
     <td>
-      <a href="https://www.geodetic.gov.hk/">地政總署測繪處大地測量組</a><br/>
-      <em>Geodetic Survey Section, Survey and Mapping Office, Lands Department</em>
+      <a href="https://www.geodetic.gov.hk/">地政總署測繪處</a><br/>
+      <em>Survey and Mapping Office</em>
     </td>
   </tr>
   <tr>
@@ -655,6 +655,245 @@ On this page:
 | Transform Parameters | -191.90441429 -39.30318279 -111.45032835 0.00928836 -0.01975479 0.00427372 0.252906278 |
 
 ## Southern Asia
+
+### Afghanistan
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      اداره عمومی جیودیزی وکارتوگرافی<br/>
+      <em>Afghan Geodesy and Cartography Head Office</em>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:6326</strong> &nbsp; World Geodetic System 1984 ensemble
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7030</strong> &nbsp; WGS 84
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      UTM
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:32642** &nbsp; WGS84 / UTM zone 42N
+
+*Between 66°E and 72°E, northern hemisphere between equator and 84°N, onshore and offshore.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | UTM |
+| Hemisphere | North |
+| Zone | 42 |
+
+---
+
+### Bangladesh
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://sob.gov.bd/">বাংলাদেশ জরিপ অধিদপ্তর</a><br/>
+      <em>Survey of Bangladesh</em>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:6326</strong> &nbsp; World Geodetic System 1984 ensemble
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7030</strong> &nbsp; WGS 84
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      Transverse Mercator
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:9680** &nbsp; WGS 84 / TM 90 NE
+
+*Bangladesh - onshore and offshore.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | Transverse Mercator |
+| Reference Ellipsoid | WGS84 [EPSG:7030] |
+| Origin Longitude | 90 |
+| Origin Latitude | 0 |
+| False Easting | 500000 |
+| False Northing | 0 |
+| Scale Factors | 0.9996 |
+| Transform Parameters | 0 0 0 0 0 0 0 |
+
+---
+
+### India
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://surveyofindia.gov.in/">भारतीय सर्वेक्षण विभाग</a><br/>
+      <em>Survey of India</em>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:6146</strong> &nbsp; Kalianpur 1975
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7045</strong> &nbsp; Everest 1830 (1975 Definition)
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      Lambert Conformal Conic<br/>
+      Transverse Mercator
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:24343** &nbsp; Kalianpur 1975 / UTM zone 43N
+
+*India - mainland onshore between 72°E and 78°E.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | Transverse Mercator |
+| Reference Ellipsoid | Custom |
+| Semi-major Axis | 6377299.151 |
+| Inverse Flattening | 300.8017255 |
+| Origin Longitude | 75 |
+| Origin Latitude | 0 |
+| False Easting | 500000 |
+| False Northing | 0 |
+| Scale Factors | 0.9996 |
+| Transform Parameters | 295 736 257 |
+
+---
+
+### Pakistan
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://www.surveyofpakistan.gov.pk/">مساحتِ پاکستان</a><br/>
+      <em>Survey of Pakistan</em>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:6145</strong> &nbsp; Kalianpur 1962
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7044</strong> &nbsp; Everest 1830 (1962 Definition)
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      Lambert Conformal Conic<br/>
+      Transverse Mercator
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:24313** &nbsp; Kalianpur 1962 / UTM zone 43N
+
+*Pakistan - east of 72°E.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | Transverse Mercator |
+| Reference Ellipsoid | Custom |
+| Semi-major Axis | 6377301.243 |
+| Inverse Flattening | 300.8017255 |
+| Origin Longitude | 75 |
+| Origin Latitude | 0 |
+| False Easting | 500000 |
+| False Northing | 0 |
+| Scale Factors | 0.9996 |
+| Transform Parameters | 283 682 231 |
+
+---
+
+### Sri Lanka
+
+<table>
+  <tr>
+    <td>Authority</td>
+    <td>
+      <a href="https://survey.gov.lk/sdweb/home.php">ශ්‍රී ලංකා මිනින්දෝරු දෙපාර්තමේන්තුව</a><br/>
+      <em>Survey Department of Sri Lanka</em>
+    </td>
+  </tr>
+  <tr>
+    <td>Datum</td>
+    <td>
+      <strong>EPSG:1053</strong> &nbsp; Sri Lanka Datum 1999
+    </td>
+  </tr>
+  <tr>
+    <td>Ellipsoid</td>
+    <td>
+      <strong>EPSG:7015</strong> &nbsp; Everest 1830 (1937 Adjustment)
+    </td>
+  </tr>
+  <tr>
+    <td>Projection</td>
+    <td>
+      Transverse Mercator
+    </td>
+  </tr>
+</table>
+<br/>
+
+**EPSG:5235** &nbsp; SLD99 / Sri Lanka Grid 1999
+
+*Sri Lanka - onshore.*
+
+| Field | Value |
+| ----- | ----- |
+| Projection | Transverse Mercator |
+| Reference Ellipsoid | Everest 1830 (1937 Adjustment) [EPSG:7015] |
+| Origin Longitude | 80.7717130833333 |
+| Origin Latitude | 7.00047152777778 |
+| False Easting | 500000 |
+| False Northing | 500000 |
+| Scale Factors | 0.9999238418 |
+| Transform Parameters | -0.293 766.95 87.713 0.195704 1.695068 3.473016 -0.039338 |
 
 ## Western Asia
 
