@@ -73,7 +73,7 @@ On this page:
 * Northern Africa
   * Algeria
   * Egypt
-  * Lybia
+  * Libya
   * Morocco
   * Sudan
 * Western Africa
@@ -100,7 +100,7 @@ On this page:
   * Botswana
   * Namibia
   * South Africa
-* Northen America
+* Northern America
   * Canada
   * Mexico
   * United States

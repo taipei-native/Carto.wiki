@@ -1,6 +1,11 @@
 > 以其他語言檢視本頁： \
 > [[English|Changelog]]
 
+## 1.0.14
+
+* 修正「無分區」類型的分類與密度屬性被錯誤標註的情況。
+* 修正模組無法適當處理分區預製組件遺失的問題。［由 [DrMikaT](https://forum.paradoxplaza.com/forum/members/drmikat.1944995/) 回報］
+
 ## 1.0.13
 
 * 重新編譯模組以確保與遊戲版本 1.5.7f1 相容。

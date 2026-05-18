@@ -1,6 +1,11 @@
 > View this page in other language: \
 > [[中文|Changelog-zh]]
 
+## 1.0.14
+
+* Fixed cases where unzoned zoning types were tagged with incorrect category and density attributes.
+* Fixed the zoning type collection process failing to gracefully handle missing prefabs.  [Reported by [DrMikaT](https://forum.paradoxplaza.com/forum/members/drmikat.1944995/)]
+
 ## 1.0.13
 
 * Rebuilt the mod for game version 1.5.7f1.
