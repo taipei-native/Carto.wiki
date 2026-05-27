@@ -1,6 +1,11 @@
 > View this page in other language: \
 > [[中文|Changelog-zh]]
 
+## 1.0.15
+
+* Fixed the version of Road Speed Adjuster was not evaluated in the log file.
+* Added an API entry point for external assemblies. [Suggested by [cabbagemw](https://github.com/williamlang) and microscraft] [Credit: cabbagemw]
+
 ## 1.0.14
 
 * Fixed cases where unzoned zoning types were tagged with incorrect category and density attributes.

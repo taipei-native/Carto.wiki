@@ -1,6 +1,11 @@
 > 以其他語言檢視本頁： \
 > [[English|Changelog]]
 
+## 1.0.15
+
+* 修正日誌檔案中未標註 Road Speed Adjuster 版本狀態的問題。
+* 添加供外部組件使用的 API 入口。［由 [cabbagemw](https://github.com/williamlang) 和 microscraft 建議］［由 cabbagemw 貢獻］
+
 ## 1.0.14
 
 * 修正「無分區」類型的分類與密度屬性被錯誤標註的情況。
