@@ -1,6 +1,10 @@
 > View this page in other language: \
 > [[中文|Changelog-zh]]
 
+## 1.0.16
+
+* Rebuilt the mod for game version 1.6.0f1.
+
 ## 1.0.15
 
 * Fixed the version of Road Speed Adjuster was not evaluated in the log file.
