@@ -1,6 +1,10 @@
 > View this page in other language: \
 > [[中文|Changelog-zh]]
 
+## 1.0.17
+
+* Rebuilt the mod for game version 1.6.2f1.
+
 ## 1.0.16
 
 * Rebuilt the mod for game version 1.6.0f1.
