@@ -1,6 +1,11 @@
 > View this page in other language: \
 > [[中文|Changelog-zh]]
 
+## 1.0.18
+
+* Fixed the exported Norm16 GeoTIFF files were corrupted.
+* Fixed an issue where the `NativeText` constructor failed when a zoning type had a title containing a long UTF-8 string. [Reported by [ydcn221](https://github.com/ydcn221)]
+
 ## 1.0.17
 
 * Rebuilt the mod for game version 1.6.2f1.
