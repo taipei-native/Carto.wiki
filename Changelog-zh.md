@@ -4,7 +4,7 @@
 ## 1.0.18
 
 * 修正 Norm16 格式 GeoTIFF 檔案毀損的問題。
-* 修正分區名稱為較長的 UTF-8 字串時，`NativeText` 建構式無法執行的問題。［由 [ydcn221](https://github.com/ydcn221) 回報］
+* 修正分區名稱為較長的 UTF-8 字串時，`NativeText` 建構式無法執行的問題。［[\#7](https://github.com/taipei-native/Carto/issues/7) · 由 [ydcn221](https://github.com/ydcn221) 回報］
 
 ## 1.0.17
 

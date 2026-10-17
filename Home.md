@@ -472,15 +472,15 @@ The final tab is the **Miscellaneous** tab, which includes additional configurat
 
 * **Wage: Include Only Taxable Income** – Replaces gross income with taxable income in the Wage attribute. \
   Formula: Taxable Income = Gross Income − Exemptions. \
-  *The table of each education level’s exemption, as of game version 1.3.3f1:*
+  *The table of each education level’s exemption, as of game version 1.6.2f1:*
 
   | Education Level | Exemption (¢/month) |
   | --------------- | ------------------: |
-  | Uneducated      |              ¢ 1500 |
-  | Poorly educated |              ¢ 1800 |
-  | Educated        |              ¢ 2100 |
-  | Well educated   |              ¢ 2400 |
-  | Highly educated |              ¢ 2700 |
+  | Uneducated      |              ¢ 1200 |
+  | Poorly educated |              ¢ 1500 |
+  | Educated        |              ¢ 2000 |
+  | Well educated   |              ¢ 2500 |
+  | Highly educated |              ¢ 3000 |
 
 #### Mod Integration
 

@@ -4,7 +4,7 @@
 ## 1.0.18
 
 * Fixed the exported Norm16 GeoTIFF files were corrupted.
-* Fixed an issue where the `NativeText` constructor failed when a zoning type had a title containing a long UTF-8 string. [Reported by [ydcn221](https://github.com/ydcn221)]
+* Fixed an issue where the `NativeText` constructor failed when a zoning type had a title containing a long UTF-8 string. [[\#7](https://github.com/taipei-native/Carto/issues/7) · Reported by [ydcn221](https://github.com/ydcn221)]
 
 ## 1.0.17
 
