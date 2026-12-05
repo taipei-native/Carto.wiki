@@ -193,6 +193,7 @@ See the sections below for feature-specific lists.
 | Extractor | 1.0+ | The specialized industry area. |
 | Landfill | 1.0+ |      |
 | MapTile  | 1.0+ | Replaces `Map Tile` since 1.0. |
+| ParkDistrict | 1.0.19+ | |
 | Pathway  | 0.1+ |      |
 | POIPrivate | 1.0+ |    |
 | POIPublic  | 1.0+ |    |

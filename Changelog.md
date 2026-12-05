@@ -1,6 +1,12 @@
 > View this page in other language: \
 > [[中文|Changelog-zh]]
 
+## 1.0.19
+
+* Rebuilt the mod for game version 1.7.0f1.
+* Added Korean translations. [Credit: [lion mitchell](https://crowdin.com/profile/acelion19), [Pectus Solentis](https://crowdin.com/profile/solentis) & [m](https://crowdin.com/profile/qqqssss)]
+* Updated QGIS style presets to version 1.0.19.
+
 ## 1.0.18
 
 * Fixed the exported Norm16 GeoTIFF files were corrupted.

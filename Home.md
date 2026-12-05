@@ -32,7 +32,7 @@ This manual is organized into chapters covering each part of Carto’s workflow.
 ---
 
 > [!TIP]
-> This manual applies to version **1.0.18**. \
+> This manual applies to version **1.0.19**. \
 > *Looking for older versions? See: [0.2](https://github.com/taipei-native/Carto/wiki/Home/595dbe898804208c411b969809ad12729d1df5d9) · [0.3](https://github.com/taipei-native/Carto/wiki/Home/3274fae4b2cb3832ada269b2116b2d59fd05cc86)*
 
 ## News
@@ -127,7 +127,7 @@ All features are enabled by default. You can selectively disable or enable them 
 
 | Feature Name | Data Type | Includes | Preview |
 | ------------ | --------- | -------- | ------- |
-| Area         | Vector    | <ul> <li>Districts</li> <li>Map Tiles</li> </ul> | <img alt="Areas" src="./src/Features-Area.png" width=200 /> |
+| Area         | Vector    | <ul> <li>Districts</li> <li>Map Tiles</li> <li>Park Districts</li> </ul> | <img alt="Areas" src="./src/Features-Area.png" width=200 /> |
 | Building     | Vector    | <ul> <li>Buildings</li> <li>Landfills</li> <li>Specialized Industry</li> </ul> | <img alt="Buildings" src="./src/Features-Building.png" width=200 /> |
 | Network      | Vector    | <ul> <li>Paths and Bike Paths</li> <li>Roads</li> <li>Runways and Taxiways</li> <li>Seaways</li> <li>Tracks</li> </ul> | <img alt="Networks" src="./src/Features-Network.png" width=200 /> |
 | POI (Points of Interest) | Vector | <ul> <li>Private Facility POI</li> <li>Public Facility POI</li> <li>Transportation POI</li> <li>Utility Facility POI</li> </ul> | <img alt="POIs" src="./src/Features-POI.png" width=200 /> |

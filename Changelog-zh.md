@@ -1,6 +1,12 @@
 > 以其他語言檢視本頁： \
 > [[English|Changelog]]
 
+## 1.0.19
+
+* 重新編譯模組以確保與遊戲版本 1.7.0f1 相容。
+* 添加韓文翻譯。［由 [lion mitchell](https://crowdin.com/profile/acelion19)、[Pectus Solentis](https://crowdin.com/profile/solentis) 和 [m](https://crowdin.com/profile/qqqssss) 提供］
+* 更新 QGIS 預製樣式表至 1.0.19 版本。
+
 ## 1.0.18
 
 * 修正 Norm16 格式 GeoTIFF 檔案毀損的問題。

@@ -193,6 +193,7 @@
 | Extractor | 1.0+ | 特化工業區 |
 | Landfill | 1.0+ |      |
 | MapTile  | 1.0+ | 自 1.0 版本起取代 `Map Tile` |
+| ParkDistrict | 1.0.19+ | |
 | Pathway  | 0.1+ |      |
 | POIPrivate | 1.0+ |    |
 | POIPublic  | 1.0+ |    |
